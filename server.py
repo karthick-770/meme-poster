@@ -162,8 +162,8 @@ def find_accounts():
 
 def create_draft(account_name, caption, images):
     account(account_name)
-    if not isinstance(images, list) or not 1 <= len(images) <= 10:
-        raise Problem("A post needs 1 to 10 pictures.")
+    if not isinstance(images, list) or not 1 <= len(images) <= 20:
+        raise Problem("A post needs 1 to 20 pictures.")
     if len(caption) > 2200:
         raise Problem(f"The caption has {len(caption)} characters. The limit is 2200.")
     if len(re.findall(r"#\w+", caption)) > 30:

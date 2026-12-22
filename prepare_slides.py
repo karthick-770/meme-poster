@@ -8,8 +8,8 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 slug, files = sys.argv[1], sys.argv[2:]
-if not re.fullmatch(r"[a-z0-9-]+", slug) or not 1 <= len(files) <= 10:
-    sys.exit("Give a simple slug and 1 to 10 pictures.")
+if not re.fullmatch(r"[a-z0-9-]+", slug) or not 1 <= len(files) <= 20:
+    sys.exit("Give a simple slug and 1 to 20 pictures.")
 out = Path(__file__).resolve().parent / "media" / slug
 out.mkdir(parents=True, exist_ok=True)
 for i, f in enumerate(files, 1):

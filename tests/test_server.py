@@ -67,7 +67,7 @@ async def main():
             ok("six slides in order", [k[1]["image_url"].split("/")[-1] for k in kids] == IM and calls[6][1]["children"] == "1,2,3,4,5,6")
             ok("caption intact", calls[6][1]["caption"] == "½ cup 😂 #a")
             c = len(calls); await pub(d); ok("second publish does not post twice", len(calls) == c)
-            for name, k in {"tall picture refused": {"images": ["tall.jpg"]}, "png refused": {"images": ["x.png"]}, "path outside media refused": {"images": ["../accounts.json"]}, "11 pictures refused": {"images": ["1.jpg"] * 11}, "long caption refused": {"caption": "x" * 2201}}.items():
+            for name, k in {"tall picture refused": {"images": ["tall.jpg"]}, "png refused": {"images": ["x.png"]}, "path outside media refused": {"images": ["../accounts.json"]}, "21 pictures refused": {"images": ["1.jpg"] * 21}, "long caption refused": {"caption": "x" * 2201}}.items():
                 ok(name, (await draft(**k))[0])
             _, d = await draft(images=["1.jpg"]); Image.new("RGB", (1080, 1350), "white").save(W / "media" / "1.jpg")
             c = len(calls); ok("changed picture refused", (await pub(d))[0] and len(calls) == c)
