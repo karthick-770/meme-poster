@@ -10,4 +10,9 @@ A small, free MCP server that posts to Instagram with Meta's official API. Pytho
 
 **Never put an access token in this repository.** In a Claude cloud session, save it as a network secret for the API host. Elsewhere, set `IG_TOKEN` in your own shell.
 
+Two kinds of key work. Set `host` and `ig_id` in `accounts.json` to match:
+
+- Starts with `IG`: `graph.instagram.com`, and `me`.
+- Starts with `EAA`: `graph.facebook.com`, and the number from `find_accounts`. The Instagram account must be linked to a Facebook Page.
+
 Test: `python3 tests/test_server.py` (needs `mcp` and `pillow`; uses a fake Instagram, posts nothing).

@@ -145,6 +145,21 @@ def check_account(account_name):
     return {"connected": True, "username": me["username"]}
 
 
+def find_accounts():
+    """Facebook keys only: the Instagram pages this key can reach. Asks for no page tokens."""
+    out, after = [], {}
+    while True:
+        r = api({"host": "graph.facebook.com"}, "GET", "me/accounts",
+                fields="name,instagram_business_account{id,username}", limit=100, **after)
+        for p in r.get("data", []):
+            ig = p.get("instagram_business_account") or {}
+            out.append({"facebook_page": p.get("name"), "ig_id": ig.get("id"), "username": ig.get("username")})
+        cursor = r.get("paging", {}).get("cursors", {}).get("after")
+        if not r.get("paging", {}).get("next") or not cursor:
+            return out
+        after = {"after": cursor}
+
+
 def create_draft(account_name, caption, images):
     account(account_name)
     if not isinstance(images, list) or not 1 <= len(images) <= 10:
@@ -241,6 +256,7 @@ ACC = {"account_name": {**S, "description": "A key from accounts.json, such as c
 TOOLS = {
     "list_accounts": (list_accounts, "List the Instagram pages this server knows.", {}, []),
     "check_account": (check_account, "Check that the access key works and belongs to the right page.", ACC, ["account_name"]),
+    "find_accounts": (find_accounts, "With a Facebook key (starts with EAA): list linked Instagram pages and their ids for accounts.json.", {}, []),
     "create_draft": (create_draft, "Check and save a post as a draft. Does not post.",
                      {**ACC, "caption": S, "images": {"type": "array", "items": S, "description": "JPEG paths inside media/, in swipe order"}},
                      ["account_name", "caption", "images"]),

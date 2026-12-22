@@ -21,6 +21,9 @@ class Fake(BaseHTTPRequestHandler):
             f = W / "media" / p[5:]
             if not f.exists(): return self.out({}, 404)
             self.send_response(200); self.send_header("Content-Type", "image/jpeg"); self.end_headers(); return self.wfile.write(f.read_bytes())
+        if p == "/me/accounts":
+            if "after=" in self.path: return self.out({"data": [{"name": "No IG"}]})
+            return self.out({"data": [{"name": "Karlh", "instagram_business_account": {"id": "178", "username": "karlh.cooks"}}], "paging": {"cursors": {"after": "c"}, "next": "x"}})
         if p == "/me": return self.out({"username": mode["user"]})
         if "permalink" in self.path and "limit" not in self.path: return self.out({"permalink": "https://www.instagram.com/p/TEST/"})
         if "status_code" in self.path: return self.out({"status_code": mode["status"], "status": "x"})
@@ -53,7 +56,8 @@ async def main():
                 return (bad, txt if bad else json.loads(txt))
             async def draft(**k): return (await t("create_draft", **{"account_name": "cooking", "caption": "½ cup 😂 #a", "images": IM, **k}))
             pub = lambda d, **k: t("publish_draft", **{"draft_id": d["draft_id"], "revision_seen": d["revision"], "owner_approved": True, **k})
-            ok("tools listed", len((await s.list_tools()).tools) == 6)
+            ok("tools listed", len((await s.list_tools()).tools) == 7)
+            e, m = await t("find_accounts"); ok("Facebook key lists linked pages", not e and [x["ig_id"] for x in m] == ["178", None])
             e, d = await draft(); ok("draft saved, nothing sent", not e and not calls)
             e, m = await pub(d, owner_approved=False); ok("no approval refused", e and not calls)
             e, m = await pub(d, revision_seen="zzz"); ok("wrong revision refused", e and not calls)
