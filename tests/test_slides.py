@@ -18,13 +18,14 @@ def run(*a, limit="14"):
     r = subprocess.run([sys.executable, str(HERE / "make_slides.py"), str(HERE / "cases/case-02-lemon-rice.json"), *a], env=env, capture_output=True, text=True); return r.returncode, r.stdout + r.stderr
 n = [0, 0]
 def ok(name, c): n[not c] += 1; print("PASS" if c else "FAIL", name)
+N = len(json.load(open(HERE / "cases/case-02-lemon-rice.json"))["slides"])
 D = W / "media/case-02-lemon-rice"
 mode["code"] = 401; c, o = run(); ok("bad key stops after one try, key hidden", c and len(calls) == 1 and "sk-abc" not in o)
 mode["code"] = 200; calls.clear(); c, o = run()
-ok("six slides made", c == 0 and len(list(D.glob("*.jpg"))) == 6)
-ok("slide 1 first, then styled on it", [x[0].split("/")[-1] for x in calls] == ["generations"] + ["edits"] * 5 and all(b'name="image"' in x[1] for x in calls[1:]))
+ok("every slide made", c == 0 and len(list(D.glob("*.jpg"))) == N)
+ok("slide 1 first, then styled on it", [x[0].split("/")[-1] for x in calls] == ["generations"] + ["edits"] * (N - 1) and all(b'name="image"' in x[1] for x in calls[1:]))
 ok("size is 1080x1350", all(Image.open(p).size == (1080, 1350) for p in D.glob("*.jpg")))
 calls.clear(); run(); ok("second run costs nothing", not calls)
 run("--only", "3", "--redo"); ok("one slide can be redone", len(calls) == 1)
-calls.clear(); c, o = run("--redo", limit="9"); ok("daily limit holds", c and len(calls) == 1 and "Daily limit" in o)
+calls.clear(); c, o = run("--redo", limit=str(N + 3)); ok("daily limit holds", c and len(calls) == 1 and "Daily limit" in o)
 print(f"{n[0]} passed, {n[1]} failed"); sys.exit(bool(n[1]))
