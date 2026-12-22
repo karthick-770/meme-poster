@@ -1,0 +1,10 @@
+{
+  "media_base_url": "https://raw.githubusercontent.com/karthick-770/meme-poster/main/media",
+  "accounts": {
+    "cooking": {
+      "username": "karlh.cooks",
+      "ig_id": "me",
+      "host": "graph.instagram.com"
+    }
+  }
+}
