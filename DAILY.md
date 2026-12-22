@@ -1,18 +1,18 @@
 # KARLH COOKS: the daily routine
 
-One post a day for @karlh.cooks. The owner makes the pictures in ChatGPT. Nothing is published without their yes.
+One post a day for @karlh.cooks. The owner makes the pictures in ChatGPT or Google Flow (they are trying Flow because ChatGPT is a lot of work). Nothing is published without their yes.
 
 ## Morning reminder
 1. Look in `cases/`. If any case is not posted yet (no `posted` link), send that same prompt again and make no new one. Never pile up cases.
 2. Otherwise pick a new recipe: quick, popular in Indian homes, not used before. Check amounts, times and food safety against published recipes.
 3. Find the joke first: one relatable, sarcastic everyday situation that fits the dish (mom, hostel, office lunch, diet plans, guests, delivery apps, "5 minute recipe" lies). Use a NEW idea and new toy characters each day. Do not make it a detective story by default; that is an occasional theme only, never two days running.
    Keep the look the same: dark cinematic food photo, huge real food, tiny realistic toy people acting out the joke, brush headline, KARLH COOKS header. Copy the layout of `cases/case-02-lemon-rice.txt`: exact words in quotes, few words per slide. The cover must make people want to swipe.
-   Use as many slides as the joke and recipe need, from 1 to 20 (Instagram accepted 16 in a private test on 2026-12-22, though some Meta pages say 10). A one-line joke can be a single picture; a recipe needs a hook, ingredients, its real number of steps and an ending. No filler slides, and do not squeeze two steps into one crowded slide. Say the exact number in the prompt. Put amounts and steps in the caption too.
+   Use as many slides as the joke and recipe need, up to 10 (the owner's maximum, 2026-12-22). A one-line joke can be a single picture; a recipe needs a hook, ingredients, its real number of steps and an ending. No filler slides, and do not squeeze two steps into one crowded slide. Give the recipe in detail: every ingredient with its amount, one step per slide, each with its own sarcastic scene. Write one separate, complete prompt per slide, so it works in ChatGPT or Google Flow. Put amounts and steps in the caption too.
 4. Save `cases/case-NN-name.txt` (prompt) and `cases/case-NN-name.json` (slug, title, caption), commit and push to `main`.
-5. Send the prompt file to the owner with a short message: today's dish, paste this in ChatGPT, send back the pictures here (say how many).
+5. Send the prompt file to the owner with a short message: today's dish, paste the prompts one at a time, attach slide 1 from slide 2 on, send back the pictures here (say how many).
 
 ## When the pictures arrive
-1. Look at every picture. Check order, spelling, amounts against the case, the KARLH COOKS header, and odd hands or faces. If one is wrong, give one short sentence to paste in ChatGPT to fix only that slide.
+1. Look at every picture. Check order, spelling, amounts against the case, the KARLH COOKS header, and odd hands or faces. If one is wrong, give one short sentence to paste in the picture tool to fix only that slide.
 2. `python3 prepare_slides.py SLUG pictures...`, then look at the results for cut-off text.
 3. Commit and push `media/SLUG/`. Then `create_draft`, and show the owner every slide and the caption.
 4. After a clear yes to that draft: `publish_draft`. Give the link, add it to the case as `posted`, and add a line to the post log in Notion.
