@@ -24,11 +24,11 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
    when they run out. Put the question first, then answer it.
    Crime posts are true stories with a hook: who, how, how it ended. No invented characters or
    comparisons there. Two independent sources for each claim, else drop it.
-   Pictures: every slide can have one. Vary the kind within a post and tie each to its slide
-   (Karthick, 2026-12-23: not always 3D models): Karthick's own 3D character pictures, realistic
-   object or scene shots, drawn illustrations, licensed real photos with credit, charts and number
-   cards, and only sometimes tiny 3D toy scenes. GPT makes the new ones. Never put a real or
-   recognisable person in a GPT picture, and never present one as a real photo.
+   Pictures: every slide can have one, and each must be relevant to its slide. Anything that fits:
+   3D miniature scenes, real photos (licensed, with credit), Karthick's own character pictures,
+   realistic shots, illustrations, charts. Do not repeat the same kind, idea or layout over and
+   over, within a post or against recent posts (Karthick, 2026-12-23). GPT makes the new ones. Never
+   put a real or recognisable person in a GPT picture, or present one as a real photo.
    No "AI-generated" label on slides or captions.
    Karthick's character: use the pictures he sent, unchanged ("photo" type). Do not regenerate his
    face. They are kept out of this public repository; if they are not on disk, ask him for them.
