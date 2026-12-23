@@ -5,7 +5,7 @@
 
 spec: {"accent": "gold|mint|coral", "slides": [ {type, head, body, ...} ]}
   type "cover"/"pic": "prompt" (3D scene or object picture); "character": true puts character.jpg in it and optional "lift" (px to move it up)
-  type "photo": "file": a full-slide picture; licensed real photos need "credit" (printed on the slide)
+  type "photo": "file": a full-slide picture; licensed real photos need "credit" (printed on the slide); "lift" moves it up
   type "rows":   "rows": [[label, value], ...]      last row is highlighted
   type "bars":   "bars": [[label, number, shown], ...]
   type "versus": "sides": [[title, subtitle], [title, subtitle]]
@@ -222,7 +222,7 @@ def main():
             if photo.width < W:  # enlarging is what made the pixelated set
                 raise SystemExit(f"slide {n}: photo is {photo.width} wide, needs at least {W}")
             if photo.height >= H:
-                im.paste(ImageOps.fit(photo, (W, H), Image.LANCZOS), (0, 0))
+                im.paste(ImageOps.fit(photo, (W, H), Image.LANCZOS), (0, -s.get("lift", 0)))
             else:
                 wide(im, photo)
             top = slide.layout(head, body, size)[2]
