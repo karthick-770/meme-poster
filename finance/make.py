@@ -14,7 +14,7 @@ spec: {"accent": "gold|mint|coral", "slides": [ {type, head, body, ...} ]}
 """
 import argparse, base64, io, json, subprocess, tarfile, urllib.request
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont, ImageOps
+from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
 
 W, H, M = 1080, 1350, 70
 BG, WHITE, BODY, DIM = (8, 10, 14), (255, 255, 255), (212, 216, 222), (150, 156, 166)
@@ -177,6 +177,17 @@ def fade(im, start, length):
     im.paste(BG, (0, 0), mask.resize((W, H)))
 
 
+def wide(im, photo, top=280):
+    """A landscape picture, whole and only shrunk; its top edge is stretched upward and the bottom fades out."""
+    sharp = photo.resize((W, round(photo.height * W / photo.width)), Image.LANCZOS)
+    sky = sharp.crop((0, 0, W, 6)).resize((W, 1)).filter(ImageFilter.GaussianBlur(25)).resize((W, top + 60))
+    im.paste(sky, (0, 0))
+    mask = Image.new("L", (1, sharp.height))
+    for y in range(sharp.height):
+        mask.putpixel((0, y), int(255 * max(min(y / 60, (sharp.height - y) / 230, 1), 0)))
+    im.paste(sharp, (0, top), mask.resize(sharp.size))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("spec")
@@ -208,9 +219,12 @@ def main():
             slide.text(im, head, body, size)
         elif kind == "photo":
             photo = Image.open(s["file"]).convert("RGB")
-            if photo.width < W or photo.height < H:  # enlarging is what made the pixelated set
-                raise SystemExit(f"slide {n}: photo is {photo.width}x{photo.height}, needs at least {W}x{H}")
-            im.paste(ImageOps.fit(photo, (W, H), Image.LANCZOS), (0, 0))
+            if photo.width < W:  # enlarging is what made the pixelated set
+                raise SystemExit(f"slide {n}: photo is {photo.width} wide, needs at least {W}")
+            if photo.height >= H:
+                im.paste(ImageOps.fit(photo, (W, H), Image.LANCZOS), (0, 0))
+            else:
+                wide(im, photo)
             top = slide.layout(head, body, size)[2]
             fade(im, top - 200, 240)
             slide.text(im, head, body, size)
