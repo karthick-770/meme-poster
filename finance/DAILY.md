@@ -16,6 +16,8 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
    (Karthick, 2026-12-23). Assume the reader knows no finance.
    Invented example characters use only the names listed in the Notion playbook; ask Karthick
    when they run out. Put the question first, then answer it.
+   Crime posts are true stories told with a hook: who, how, how it ended. No invented characters
+   or comparisons there; those belong to learning posts (Karthick, 2026-12-23).
    Mix the pictures and tie each one to what its slide says (Karthick, 2026-12-23):
    - 3D miniature scenes with tiny toy people acting out the idea (the cover is the most surprising one);
    - real photos of the actual place or object, where one exists: public domain or CC licensed
