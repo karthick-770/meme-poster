@@ -17,6 +17,9 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
    - close-ups, number cards and charts.
    Make each post unique: a new visual idea and layout mix compared with the post log.
    For current news, use a photo from that event only if its licence allows reuse.
+   If the photo site refuses (429), wait, try once more, then use 3D scenes and tell Karthick
+   the draft has no real photo. Do not get around the limit.
+   In prompts ask for blank or Indian-style money, never US dollars.
 6. `python3 finance/make.py spec.json --out DIR --account <ID from the playbook>`; look at overview.jpg.
    Never enlarge a picture (Karthick took down a pixelated set).
 7. Upload through the "Vidiq MCP Finance" connector and create an Instagram draft. Caption: explains the
