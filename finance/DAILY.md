@@ -16,6 +16,10 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
    amounts from cover to last slide. One quiet accent per post.
    Readers know no finance: plain words, how it works, everyday comparisons. Short, punchy
    headlines; no filler. Explain, never advise.
+   Stories are told by an interesting storyteller, in detail (Karthick, 2026-12-23): every slide
+   carries the story forward (what happened, why it matters, what comes next) and ends so the reader
+   wants the next one. Facts only; no invented thoughts, dialogue or scenes.
+   Other finance posts are very explanatory: each step in plain words, with why and an example.
    Invented example characters use only the names listed in the Notion playbook; ask Karthick
    when they run out. Put the question first, then answer it.
    Crime posts are true stories with a hook: who, how, how it ended. No invented characters or
