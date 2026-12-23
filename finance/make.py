@@ -176,11 +176,12 @@ def explain(slide, im, spec):
     d = ImageDraw.Draw(im)
     size = spec.get("size", 84)
     font, rupee = slide.head_fonts(size)
-    bf, lf = inter(42), inter(40, "SemiBold")
+    bf, lf = inter(spec.get("text", 42)), inter(40, "SemiBold")
+    lh = int(bf.size * 1.42)
     heads = slide.wrap(spec["head"], font, rupee, W - 2 * M)
     paras = [slide.wrap(t, bf, bf, W - 2 * M) for t in spec["body"]]
     like = slide.wrap(spec["like"], lf, lf, W - 2 * M - 80) if spec.get("like") else []
-    total = len(heads) * int(size * 1.18) + sum(len(p) * 60 + 34 for p in paras) + (len(like) * 58 + 150 if like else 0)
+    total = len(heads) * int(size * 1.18) + sum(len(p) * lh + 34 for p in paras) + (len(like) * 58 + 150 if like else 0)
     if total > H - 300:
         raise SystemExit("too much text for one slide: " + spec["head"])
     y = 180 + (H - 300 - total) // 2
@@ -194,7 +195,7 @@ def explain(slide, im, spec):
         y += 34
         for line in para:
             d.text((M, y), " ".join(w for w, _ in line), font=bf, fill=BODY)
-            y += 60
+            y += lh
     if like:
         y += 44
         d.rounded_rectangle((M, y, W - M, y + len(like) * 58 + 106), 22, fill=PANEL, outline=LINE, width=2)
