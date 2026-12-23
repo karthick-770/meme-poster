@@ -20,11 +20,14 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
    when they run out. Put the question first, then answer it.
    Crime posts are true stories with a hook: who, how, how it ended. No invented characters or
    comparisons there. Two independent sources for each claim, else drop it.
-   Pictures: every slide can have one, made with GPT, each tied to what its slide says. Mix kinds
-   (tiny 3D toy people acting the idea, objects, close-ups, licensed real photos with credit,
-   charts). Never a real or recognisable person, and never an AI picture presented as a real photo.
-   No "AI-generated" label on slides or captions. No avatar of Karthick, except pictures he made
-   himself in Flow ("photo" type, one per post, never edit his face).
+   Pictures: every slide can have one. Vary the kind within a post and tie each to its slide
+   (Karthick, 2026-12-23: not always 3D models): Karthick's own 3D character pictures, realistic
+   object or scene shots, drawn illustrations, licensed real photos with credit, charts and number
+   cards, and only sometimes tiny 3D toy scenes. GPT makes the new ones. Never put a real or
+   recognisable person in a GPT picture, and never present one as a real photo.
+   No "AI-generated" label on slides or captions.
+   Karthick's character: use the pictures he sent, unchanged ("photo" type). Do not regenerate his
+   face. They are kept out of this public repository; if they are not on disk, ask him for them.
    If GPT is unavailable, say so and ask; do not quietly swap in another picture source.
 6. Run `python3 -I finance/make.py spec.json --out DIR`. It makes each "prompt" picture with GPT
    (Codex signed in with Karthick's ChatGPT plan, profile CODEX_HOME=/root/.gpt-mcp/finance; never
