@@ -15,9 +15,9 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
      (Wikimedia Commons), at least 1080x1350, with author and licence on the slide and in the caption.
      Check the licence on the file's own page. Never present an AI picture as a real photo;
    - close-ups, number cards and charts.
-   Recurring character (Karthick, 2026-12-23, "both" toy people and one character): the young man
-   (curly black hair, light blue shirt) in character.jpg, set "character": true. Not Karthick. If the picture service flags a scene, choose a different scene. Use him on the cover or one explaining
-   slide per post, toy people and other pictures elsewhere. Never make him a real person.
+   Recurring character (Karthick, 2026-12-23): only Karthick's own pictures, made by him in Flow
+   with an exact-face reference. Do not generate the character yourself. When he sends pictures, use
+   them as full slides ("photo" type, no credit), one per post. Until then use toy people only.
    Make each post unique: a new visual idea and layout mix compared with the post log.
    For current news, use a photo from that event only if its licence allows reuse.
    If the photo site refuses (429), wait, try once more, then use 3D scenes and tell Karthick

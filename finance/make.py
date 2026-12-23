@@ -5,7 +5,7 @@
 
 spec: {"accent": "gold|mint|coral", "slides": [ {type, head, body, ...} ]}
   type "cover"/"pic": "prompt" (3D scene or object picture); "character": true puts character.jpg in it and optional "lift" (px to move it up)
-  type "photo": "file": a licensed real photo, "credit": author and licence (printed on the slide)
+  type "photo": "file": a full-slide picture; licensed real photos need "credit" (printed on the slide)
   type "rows":   "rows": [[label, value], ...]      last row is highlighted
   type "bars":   "bars": [[label, number, shown], ...]
   type "versus": "sides": [[title, subtitle], [title, subtitle]]
@@ -214,7 +214,8 @@ def main():
             top = slide.layout(head, body, size)[2]
             fade(im, top - 200, 240)
             slide.text(im, head, body, size)
-            ImageDraw.Draw(im).text((M, 90), "Photo: " + s["credit"], font=inter(22), fill=WHITE,
+            if s.get("credit"):
+                ImageDraw.Draw(im).text((M, 90), "Photo: " + s["credit"], font=inter(22), fill=WHITE,
                                     anchor="lm", stroke_width=2, stroke_fill=BG)
         else:
             top = slide.layout(head, body, size)[2]
