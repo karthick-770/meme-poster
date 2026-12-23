@@ -14,6 +14,8 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
    works, and give an everyday comparison ("explain" slides). Completeness before a short count.
    One person, one item and one set of amounts from cover to last slide, comparisons included
    (Karthick, 2026-12-23). Assume the reader knows no finance.
+   Invented example characters use only the names listed in the Notion playbook; ask Karthick
+   when they run out. Put the question first, then answer it.
    Mix the pictures and tie each one to what its slide says (Karthick, 2026-12-23):
    - 3D miniature scenes with tiny toy people acting out the idea (the cover is the most surprising one);
    - real photos of the actual place or object, where one exists: public domain or CC licensed
