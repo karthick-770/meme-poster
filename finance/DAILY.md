@@ -8,7 +8,15 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
 3. Pick one topic not already in the post log: personal or business finance, or a real financial crime.
 4. Check every fact and calculation (web search). Explain, never advise. Label assumed numbers.
 5. Write a spec (see make.py): cover, explanation slides, a number card, and "last" with sources.
-   Object pictures only: no 3D character, no people, never repeat a picture idea. 4 to 8 slides.
+   No 3D character and no people made by AI. 4 to 8 slides.
+   Mix the pictures and tie each one to what its slide says (Karthick, 2026-12-23):
+   - 3D miniature scenes that act out the idea (the cover is the most surprising one);
+   - real photos of the actual place or object, where one exists: public domain or CC licensed
+     (Wikimedia Commons), at least 1080x1350, with author and licence on the slide and in the caption.
+     Check the licence on the file's own page. Never present an AI picture as a real photo;
+   - close-ups, number cards and charts.
+   Make each post unique: a new visual idea and layout mix compared with the post log.
+   For current news, use a photo from that event only if its licence allows reuse.
 6. `python3 finance/make.py spec.json --out DIR --account <ID from the playbook>`; look at overview.jpg.
    Never enlarge a picture (Karthick took down a pixelated set).
 7. Upload through the "Vidiq MCP Finance" connector and create an Instagram draft. Caption: explains the

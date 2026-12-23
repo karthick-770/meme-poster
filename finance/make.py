@@ -5,6 +5,7 @@
 
 spec: {"accent": "gold|mint|coral", "slides": [ {type, head, body, ...} ]}
   type "cover"/"pic": "prompt" (object picture, no people) and optional "lift" (px to move it up)
+  type "photo": "file": a licensed real photo, "credit": author and licence (printed on the slide)
   type "rows":   "rows": [[label, value], ...]      last row is highlighted
   type "bars":   "bars": [[label, number, shown], ...]
   type "versus": "sides": [[title, subtitle], [title, subtitle]]
@@ -13,7 +14,7 @@ spec: {"accent": "gold|mint|coral", "slides": [ {type, head, body, ...} ]}
 """
 import argparse, base64, io, json, subprocess, tarfile, urllib.request
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 W, H, M = 1080, 1350, 70
 BG, WHITE, BODY, DIM = (8, 10, 14), (255, 255, 255), (212, 216, 222), (150, 156, 166)
@@ -201,6 +202,16 @@ def main():
             top = slide.layout(head, body, size)[2]
             fade(im, top - 200, 240)
             slide.text(im, head, body, size)
+        elif kind == "photo":
+            photo = Image.open(s["file"]).convert("RGB")
+            if photo.width < W or photo.height < H:  # enlarging is what made the pixelated set
+                raise SystemExit(f"slide {n}: photo is {photo.width}x{photo.height}, needs at least {W}x{H}")
+            im.paste(ImageOps.fit(photo, (W, H), Image.LANCZOS), (0, 0))
+            top = slide.layout(head, body, size)[2]
+            fade(im, top - 200, 240)
+            slide.text(im, head, body, size)
+            ImageDraw.Draw(im).text((M, 90), "Photo: " + s["credit"], font=inter(22), fill=WHITE,
+                                    anchor="lm", stroke_width=2, stroke_fill=BG)
         else:
             top = slide.layout(head, body, size)[2]
             slide.card(im, s, 190, top - 50)
