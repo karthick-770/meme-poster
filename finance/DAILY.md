@@ -18,6 +18,9 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
    Recurring character (Karthick, 2026-12-23): only Karthick's own pictures, made by him in Flow
    with an exact-face reference. Do not generate the character yourself. When he sends pictures, use
    them as full slides ("photo" type, no credit), one per post. Until then use toy people only.
+   Karthick wants the picture to fill the whole slide (2026-12-23). If his picture is landscape,
+   extend it above and below with the image model (grey canvas as input image), then paste his
+   original pixels back over the result so the face stays his. Zoom in on the joins.
    Make each post unique: a new visual idea and layout mix compared with the post log.
    For current news, use a photo from that event only if its licence allows reuse.
    If the photo site refuses (429), wait, try once more, then use 3D scenes and tell Karthick
