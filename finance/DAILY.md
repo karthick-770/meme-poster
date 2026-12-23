@@ -26,10 +26,11 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
    No "AI-generated" label on slides or captions. No avatar of Karthick, except pictures he made
    himself in Flow ("photo" type, one per post, never edit his face).
    If GPT is unavailable, say so and ask; do not quietly swap in another picture source.
-6. Make the pictures with GPT (Codex signed in with Karthick's ChatGPT plan, profile
-   CODEX_HOME=/root/.gpt-mcp/finance; never save the login anywhere else). Save each as
-   DIR/pic-{slide}.png, then `python3 finance/make.py spec.json --out DIR --account <ID from the
-   playbook>` and look at overview.jpg. Never enlarge a picture.
+6. Run `python3 -I finance/make.py spec.json --out DIR`. It makes each "prompt" picture with GPT
+   (Codex signed in with Karthick's ChatGPT plan, profile CODEX_HOME=/root/.gpt-mcp/finance; never
+   save the login anywhere else). Look at overview.jpg. Never enlarge a picture. If Codex is not
+   installed or signed out: `npm i -g @openai/codex`, `codex login --device-auth`, and send Karthick
+   the code.
 7. Upload through the "Vidiq MCP Finance" connector and create an Instagram draft. Caption: explains
    the content, ends "Education only, not financial advice", with the hashtags that suit it.
 8. Send Karthick the overview and caption, with the sources, and ask whether to publish.

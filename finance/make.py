@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
 """Build one finance carousel (1080x1350) from a JSON spec.
 
-    python3 finance/make.py post.json --out DIR --account CLOUDFLARE_ACCOUNT_ID
+    python3 finance/make.py post.json --out DIR
 
 spec: {"accent": "gold|mint|coral", "slides": [ {type, head, body, ...} ]}
-  type "cover"/"pic": "prompt" (3D scene or object picture); "character": true puts character.jpg in it and optional "lift" (px to move it up)
+  type "cover"/"pic": "prompt" (what GPT should draw) and optional "lift" (px to move it up)
+  "explain" and "last" slides also take "prompt": the picture sits behind the text
   type "photo": "file": a full-slide picture; licensed real photos need "credit" (printed on the slide); "lift" moves it up
   type "rows":   "rows": [[label, value], ...]      last row is highlighted
   type "bars":   "bars": [[label, number, shown], ...]
   type "versus": "sides": [[title, subtitle], [title, subtitle]]
   type "explain": "body": list of short paragraphs, "like": an everyday comparison shown in a box
   type "last":   "source": small print
-*word* in "head" takes the accent colour. The Cloudflare key is added by the environment.
+*word* in "head" takes the accent colour.
+Pictures are made by GPT through the Codex CLI (signed in with a ChatGPT plan) and kept as DIR/pic-N.png.
 """
-import argparse, base64, io, json, subprocess, tarfile, urllib.request
+import argparse, io, json, os, re, shutil, subprocess, tarfile, tempfile, urllib.request
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageOps, ImageFilter
 
@@ -21,9 +23,9 @@ W, H, M = 1080, 1350, 70
 BG, WHITE, BODY, DIM = (8, 10, 14), (255, 255, 255), (212, 216, 222), (150, 156, 166)
 PANEL, LINE = (20, 24, 31), (48, 54, 64)
 ACCENT = {"gold": (242, 196, 100), "mint": (61, 245, 160), "coral": (240, 140, 120)}
-MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
-TAIL = (" The whole subject sits high in the frame, within the top 60 percent; the bottom 40 percent is"
-        " empty deep shadow. Photorealistic, razor sharp. No text, no logos.")
+CODEX_HOME = os.environ.get("CODEX_HOME", "/root/.gpt-mcp/finance")
+TAIL = (" Portrait 4:5. The whole subject sits high in the frame; the bottom third is calm and darker."
+        " Sharp. No text, no logos, no real or recognisable person.")
 
 
 def anton(out):
@@ -39,21 +41,24 @@ def inter(size, weight="Medium"):
     return ImageFont.truetype(f"/usr/share/fonts/opentype/inter/Inter-{weight}.otf", size)
 
 
-def picture(prompt, path, account, character=False):
+def picture(prompt, path):
     if not path.exists():
-        url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/{MODEL}"
-        ref = []
-        if character:
-            prompt = "The same character as in the reference image, same face, moustache, glasses, clothes and 3D style. " + prompt
-            ref = ["-F", f"input_image_0=@{Path(__file__).parent / 'character.jpg'}"]
-        res = subprocess.run(["curl", "-sS", "-m", "150", url, *ref, "--form-string", "prompt=" + prompt + TAIL,
-                              "--form-string", "width=1088", "--form-string", "height=1360"],
-                             capture_output=True, text=True, check=True)
-        data = json.loads(res.stdout)
-        if not data.get("success"):
-            raise SystemExit(f"picture failed: {data.get('errors')}")
-        Image.open(io.BytesIO(base64.b64decode(data["result"]["image"]))).convert("RGB").save(path)
-    return Image.open(path)
+        env = {**os.environ, "CODEX_HOME": CODEX_HOME}
+        if Path("/root/.ccr/ca-bundle.crt").exists():
+            env["SSL_CERT_FILE"] = "/root/.ccr/ca-bundle.crt"
+        ask = "Use your image generation tool to make one picture, then do nothing else. " + prompt + TAIL
+        with tempfile.TemporaryDirectory() as tmp:
+            res = subprocess.run(["codex", "exec", "--skip-git-repo-check", "--sandbox", "workspace-write", ask],
+                                 cwd=tmp, env=env, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=600)
+        session = re.search(r"session id: (\S+)", res.stderr + res.stdout)
+        made = sorted(Path(CODEX_HOME, "generated_images", session[1]).glob("*.png")) if session else []
+        if not made:
+            raise SystemExit("picture failed (is Codex signed in?): " + (res.stderr + res.stdout)[-600:])
+        shutil.copy(made[-1], path)
+    im = Image.open(path).convert("RGB")
+    if im.width < W or im.height < H:  # never enlarge
+        raise SystemExit(f"{path.name} is {im.width}x{im.height}, needs at least {W}x{H}")
+    return ImageOps.fit(im, (W, H), Image.LANCZOS)
 
 
 def logo():
@@ -185,6 +190,10 @@ def explain(slide, im, spec):
     if total > H - 300:
         raise SystemExit("too much text for one slide: " + spec["head"])
     y = 180 + (H - 300 - total) // 2
+    if spec.get("picture"):  # picture above, text at the bottom
+        y = H - 115 - total
+        im.paste(spec["picture"], (0, 0))
+        fade(im, y - 220, 260)
     for line in heads:
         x = M
         for word, hi in line:
@@ -228,7 +237,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("spec")
     ap.add_argument("--out", required=True)
-    ap.add_argument("--account", default="")
+    ap.add_argument("--account", help=argparse.SUPPRESS)  # old runs passed a Cloudflare ID
     args = ap.parse_args()
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
@@ -241,7 +250,12 @@ def main():
         kind = s["type"]
         head, body, size = s.get("head", ""), s.get("body", ""), s.get("size", 96)
         im = Image.new("RGB", (W, H), BG)
+        pic = out / f"pic-{n}.png"
+        if kind in ("explain", "last") and (s.get("prompt") or pic.exists()):
+            s["picture"] = picture(s.get("prompt", ""), pic)
         if kind == "last":
+            if s.get("picture"):
+                im = Image.blend(s["picture"], im, .78)
             head = head or "*SAVE* THIS. *FOLLOW* TO SEE WHERE YOUR PAISA GOES."
             slide.text(im, head, body or "Education only, not financial advice.", 104, y=430)
             d, f, y = ImageDraw.Draw(im), inter(26, "Regular"), 1080
@@ -249,7 +263,7 @@ def main():
                 d.text((W / 2, y), " ".join(w for w, _ in line), font=f, fill=DIM, anchor="ma")
                 y += 38
         elif kind in ("cover", "pic"):
-            im.paste(picture(s["prompt"], out / f"pic-{n}.png", args.account, s.get("character", False)), (-4, -5 - s.get("lift", 0)))
+            im.paste(picture(s["prompt"], pic), (0, -s.get("lift", 0)))
             top = slide.layout(head, body, size)[2]
             fade(im, top - 200, 240)
             slide.text(im, head, body, size)
