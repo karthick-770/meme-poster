@@ -8,7 +8,8 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
 3. Pick one topic not already in the post log: personal or business finance, or a real financial crime.
 4. Check every fact and calculation (web search). Explain, never advise. Label assumed numbers.
 5. Write a spec (see make.py): cover, explanation slides, a number card, and "last" with sources.
-   No avatar of Karthick. 3D toy people are wanted; never a real or recognisable person. 4 to 8 slides.
+   No avatar of Karthick. 3D toy people are wanted; never a real or recognisable person. Slide count by kind (Karthick, 2026-12-23): stories (crimes,
+   narratives) get more, about 8 to 10; learnings and explainers get fewer, about 4 to 5.
    Mix the pictures and tie each one to what its slide says (Karthick, 2026-12-23):
    - 3D miniature scenes with tiny toy people acting out the idea (the cover is the most surprising one);
    - real photos of the actual place or object, where one exists: public domain or CC licensed
