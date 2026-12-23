@@ -10,6 +10,8 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
 5. Write a spec (see make.py): cover, explanation slides, a number card, and "last" with sources.
    No avatar of Karthick. 3D toy people are wanted; never a real or recognisable person. Slide count by kind (Karthick, 2026-12-23): stories (crimes,
    narratives) get more, about 8 to 10; learnings and explainers get fewer, about 4 to 5.
+   Make the concept clear to anyone (Karthick, 2026-12-23): define it in plain words, show how it
+   works, and give an everyday comparison ("explain" slides). Completeness before a short count.
    Mix the pictures and tie each one to what its slide says (Karthick, 2026-12-23):
    - 3D miniature scenes with tiny toy people acting out the idea (the cover is the most surprising one);
    - real photos of the actual place or object, where one exists: public domain or CC licensed

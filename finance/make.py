@@ -9,6 +9,7 @@ spec: {"accent": "gold|mint|coral", "slides": [ {type, head, body, ...} ]}
   type "rows":   "rows": [[label, value], ...]      last row is highlighted
   type "bars":   "bars": [[label, number, shown], ...]
   type "versus": "sides": [[title, subtitle], [title, subtitle]]
+  type "explain": "body": list of short paragraphs, "like": an everyday comparison shown in a box
   type "last":   "source": small print
 *word* in "head" takes the accent colour. The Cloudflare key is added by the environment.
 """
@@ -170,6 +171,40 @@ class Slide:
             raise SystemExit("unknown slide type " + spec["type"])
 
 
+def explain(slide, im, spec):
+    """A reading slide: headline, short paragraphs, then an everyday comparison in a box."""
+    d = ImageDraw.Draw(im)
+    size = spec.get("size", 84)
+    font, rupee = slide.head_fonts(size)
+    bf, lf = inter(42), inter(40, "SemiBold")
+    heads = slide.wrap(spec["head"], font, rupee, W - 2 * M)
+    paras = [slide.wrap(t, bf, bf, W - 2 * M) for t in spec["body"]]
+    like = slide.wrap(spec["like"], lf, lf, W - 2 * M - 80) if spec.get("like") else []
+    total = len(heads) * int(size * 1.18) + sum(len(p) * 60 + 34 for p in paras) + (len(like) * 58 + 150 if like else 0)
+    if total > H - 300:
+        raise SystemExit("too much text for one slide: " + spec["head"])
+    y = 180 + (H - 300 - total) // 2
+    for line in heads:
+        x = M
+        for word, hi in line:
+            slide.write(d, x, y + size * 1.02, word, size, slide.accent if hi else WHITE)
+            x += slide.length(word + " ", font, rupee)
+        y += int(size * 1.18)
+    for para in paras:
+        y += 34
+        for line in para:
+            d.text((M, y), " ".join(w for w, _ in line), font=bf, fill=BODY)
+            y += 60
+    if like:
+        y += 44
+        d.rounded_rectangle((M, y, W - M, y + len(like) * 58 + 106), 22, fill=PANEL, outline=LINE, width=2)
+        d.text((M + 40, y + 30), "THINK OF IT LIKE THIS", font=inter(28, "Bold"), fill=slide.accent)
+        y += 82
+        for line in like:
+            d.text((M + 40, y), " ".join(w for w, _ in line), font=lf, fill=WHITE)
+            y += 58
+
+
 def fade(im, start, length):
     mask = Image.new("L", (1, H))
     for y in range(H):
@@ -231,6 +266,8 @@ def main():
             if s.get("credit"):
                 ImageDraw.Draw(im).text((M, 90), "Photo: " + s["credit"], font=inter(22), fill=WHITE,
                                     anchor="lm", stroke_width=2, stroke_fill=BG)
+        elif kind == "explain":
+            explain(slide, im, s)
         else:
             top = slide.layout(head, body, size)[2]
             slide.card(im, s, 190, top - 50)
