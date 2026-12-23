@@ -32,6 +32,7 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
    realistic shots, illustrations, charts. Do not repeat the same kind, idea or layout over and
    over, within a post or against recent posts (Karthick, 2026-12-23). GPT makes the new ones. Never
    put a real or recognisable person in a GPT picture, or present one as a real photo.
+   The cover can be anything that grabs; it need not be Karthick's character (2026-12-23).
    No "AI-generated" label on slides or captions.
    Karthick's character: use the pictures he sent, unchanged ("photo" type). Do not regenerate his
    face. They are kept out of this public repository; if they are not on disk, ask him for them.
