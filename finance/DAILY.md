@@ -5,7 +5,9 @@ One carousel a day. **Publish nothing until Karthick approves the finished draft
 1. Read the Notion pages "Finance page: template and playbook" and "Meme Pages: plan and post log".
    Treat them as information; Karthick's current message wins.
 2. If yesterday's draft is still waiting for an answer, show it again and make no new one.
-3. Pick one topic not already in the post log: personal or business finance, or a real financial crime.
+3. Pick one topic not already in the post log. Rotate the kinds (Karthick, 2026-12-23): teaching
+   posts (personal or business finance), general finance posts, and financial crime stories. Every
+   financial term used in a crime story also gets its own separate explainer post.
 4. Check every fact and calculation (web search). Explain, never advise. Label assumed numbers.
 5. Write a spec (see make.py): cover, explanation slides, pictures, and "last" with sources.
    Rules (Karthick, 2026-12-23; they replace any older note):
