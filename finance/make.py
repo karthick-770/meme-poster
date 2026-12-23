@@ -4,7 +4,7 @@
     python3 finance/make.py post.json --out DIR --account CLOUDFLARE_ACCOUNT_ID
 
 spec: {"accent": "gold|mint|coral", "slides": [ {type, head, body, ...} ]}
-  type "cover"/"pic": "prompt" (3D scene or object picture) and optional "lift" (px to move it up)
+  type "cover"/"pic": "prompt" (3D scene or object picture); "character": true puts character.jpg in it and optional "lift" (px to move it up)
   type "photo": "file": a licensed real photo, "credit": author and licence (printed on the slide)
   type "rows":   "rows": [[label, value], ...]      last row is highlighted
   type "bars":   "bars": [[label, number, shown], ...]
@@ -38,10 +38,14 @@ def inter(size, weight="Medium"):
     return ImageFont.truetype(f"/usr/share/fonts/opentype/inter/Inter-{weight}.otf", size)
 
 
-def picture(prompt, path, account):
+def picture(prompt, path, account, character=False):
     if not path.exists():
         url = f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/{MODEL}"
-        res = subprocess.run(["curl", "-sS", "-m", "150", url, "--form-string", "prompt=" + prompt + TAIL,
+        ref = []
+        if character:
+            prompt = "The same character as in the reference image, same face, moustache, glasses, clothes and 3D style. " + prompt
+            ref = ["-F", f"input_image_0=@{Path(__file__).parent / 'character.jpg'}"]
+        res = subprocess.run(["curl", "-sS", "-m", "150", url, *ref, "--form-string", "prompt=" + prompt + TAIL,
                               "--form-string", "width=1088", "--form-string", "height=1360"],
                              capture_output=True, text=True, check=True)
         data = json.loads(res.stdout)
@@ -198,7 +202,7 @@ def main():
                 d.text((W / 2, y), " ".join(w for w, _ in line), font=f, fill=DIM, anchor="ma")
                 y += 38
         elif kind in ("cover", "pic"):
-            im.paste(picture(s["prompt"], out / f"pic-{n}.png", args.account), (-4, -5 - s.get("lift", 0)))
+            im.paste(picture(s["prompt"], out / f"pic-{n}.png", args.account, s.get("character", False)), (-4, -5 - s.get("lift", 0)))
             top = slide.layout(head, body, size)[2]
             fade(im, top - 200, 240)
             slide.text(im, head, body, size)
