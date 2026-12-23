@@ -4,7 +4,7 @@
     python3 finance/make.py post.json --out DIR --account CLOUDFLARE_ACCOUNT_ID
 
 spec: {"accent": "gold|mint|coral", "slides": [ {type, head, body, ...} ]}
-  type "cover"/"pic": "prompt" (object picture, no people) and optional "lift" (px to move it up)
+  type "cover"/"pic": "prompt" (3D scene or object picture) and optional "lift" (px to move it up)
   type "photo": "file": a licensed real photo, "credit": author and licence (printed on the slide)
   type "rows":   "rows": [[label, value], ...]      last row is highlighted
   type "bars":   "bars": [[label, number, shown], ...]
@@ -22,7 +22,7 @@ PANEL, LINE = (20, 24, 31), (48, 54, 64)
 ACCENT = {"gold": (242, 196, 100), "mint": (61, 245, 160), "coral": (240, 140, 120)}
 MODEL = "@cf/black-forest-labs/flux-2-klein-4b"
 TAIL = (" The whole subject sits high in the frame, within the top 60 percent; the bottom 40 percent is"
-        " empty deep shadow. Photorealistic, razor sharp. No people, no hands, no text, no logos.")
+        " empty deep shadow. Photorealistic, razor sharp. No text, no logos.")
 
 
 def anton(out):
