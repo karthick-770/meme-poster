@@ -1,3 +1,4 @@
 drafts/
 __pycache__/
 .env*
+auto/posts/*/raw/
