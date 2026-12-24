@@ -15,6 +15,19 @@ const css=font('Brush',process.env.BRUSH||'knewave-latin-400-normal.woff2',400)+
 .h b{font-weight:400;color:#ffcf33}
 .p{position:absolute;font-family:Hand;color:#17120d;text-align:center;filter:drop-shadow(0 6px 9px #0009)}
 .p svg{position:absolute;inset:0;width:100%;height:100%}.p span{position:relative;display:block}
+
+.dark{position:absolute;inset:0;background:radial-gradient(120% 70% at 50% 38%,#5b3419 0,#2c190d 55%,#150b06 100%)}
+.band{position:absolute;right:0;bottom:0;-webkit-mask:linear-gradient(90deg,#0000 0,#000 45%),linear-gradient(#0000 0,#000 22%);-webkit-mask-composite:source-in;mask-composite:intersect}
+.grid{position:absolute;top:264px;left:34px;width:1012px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px 20px}
+.t{background:#f6eeda;border-radius:14px;overflow:hidden;box-shadow:0 8px 16px #000a;text-align:center;font-family:Hand;color:#17120d;padding:9px 9px 5px}
+.t img{width:100%;height:var(--h);object-fit:cover;border-radius:8px;display:block;filter:brightness(1.18)}
+.t b{display:block;font-weight:400;font-size:33px;line-height:1.08;margin-top:9px}.t i{display:block;font-style:normal;font-size:27px;line-height:1.1;color:#6b5a44}.t em{display:block;font:600 27px Head;color:#b3261a;line-height:1.35}
+.chips{position:absolute;left:50%;transform:translate(-50%,-50%);display:flex;gap:16px;white-space:nowrap;z-index:3}
+.c{display:flex;align-items:center;gap:12px;font:600 34px Head;color:#fff;padding:11px 26px 11px 20px;border-radius:44px;border:4px solid #fff0cf;box-shadow:0 6px 12px #0009}
+.c svg{height:42px;display:block}.fire{background:#c4281c}.time{background:#1f3a4d}.off{background:#4a4038}
+table{position:absolute;left:40px;top:236px;width:1000px;border-collapse:separate;border-spacing:0;background:#f6eeda;border-radius:16px;overflow:hidden;box-shadow:0 8px 18px #000b;font-family:Hand;color:#17120d}
+td{padding:9px 14px 5px;font-size:34px;line-height:1.12;border-top:2px solid #dccfb0;vertical-align:middle}tr:first-child td{border:0;background:#ad2a1c;color:#fff0cf;font:600 25px Head;padding:11px 14px}
+td:first-child{font:600 30px Head;color:#b3261a;text-align:center;width:66px}tr:first-child td:first-child{color:#fff0cf;font-size:25px}td svg{height:32px;vertical-align:-5px;margin-right:9px}td:nth-child(3){width:262px;white-space:nowrap}td:last-child{width:190px;white-space:nowrap}
 .save{position:absolute;bottom:34px;left:50%;transform:translateX(-50%);background:#c4281c;color:#fff;font:600 30px Head;padding:14px 34px;border-radius:40px}`;
 let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
 const torn=(w,h,j)=>{const s=[],n=(a,b)=>Math.max(3,Math.round(Math.abs(b-a)/(j*2.2)));const e=(x1,y1,x2,y2)=>{const k=n(x1+y1,x2+y2);for(let i=0;i<k;i++){const t=i/k;s.push([x1+(x2-x1)*t+(rnd()-.5)*j*(y1==y2?.6:1),y1+(y2-y1)*t+(rnd()-.5)*j*(y1==y2?1:.5)])}};const m=j*.6;
@@ -25,15 +38,20 @@ const stroke=()=>{const N=46,L=[],R=[];for(let i=0;i<=N;i++){const y=6+i*88/N,c=
  for(let i=0;i<16;i++){const l=rnd()<.5,y=8+rnd()*84;p+=`<path d="M${l?1+rnd()*3:90} ${y}L${l?12:99-rnd()*2} ${y+(rnd()-.5)}" stroke="#ad2a1c" stroke-width="${.5+rnd()*.9}"/>`}
  return`<svg viewBox="0 0 100 100" preserveAspectRatio="none">${p}</svg>`};
 const paper=(o,w,h,j)=>`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><defs><filter id="g${o}"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="4" seed="${o+3}"/><feColorMatrix values="0 0 0 0 .45 0 0 0 0 .36 0 0 0 0 .22 0 0 0 .5 -.12"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs><path d="${torn(w,h,j)}" fill="#f6eeda"/><path d="${torn(w,h,j)}" fill="#f6eeda" filter="url(#g${o})" opacity=".55"/></svg>`;
+const FL='M12 1C13 6 19 9 19 16a7 7 0 0 1-14 0C5 12 8 11 8 7c2 1 3 3 3 5 2-3 2-7 1-11Z';
+const flame=(n,on='#ffcf33',no='#fff3')=>`<svg viewBox="0 0 ${n<0?24:72} 24">${n<0?'<circle cx="12" cy="12" r="9" fill="none" stroke="#fff0cf" stroke-width="3"/><path d="M5.5 18.5L18.5 5.5" stroke="#fff0cf" stroke-width="3"/>':[0,1,2].map(i=>`<path transform="translate(${i*24})" d="${FL}" fill="${i<n?on:no}"/>`).join('')}</svg>`;
+const clock='<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="#ffcf33" stroke-width="2.6"/><path d="M12 6v6.5l4.2 2.6" fill="none" stroke="#ffcf33" stroke-width="2.6" stroke-linecap="round"/></svg>';
+const LV={lowest:1,low:1,medium:2,high:3,off:-1};
+const chip=c=>{const k=c.toLowerCase();return k in LV?`<div class="c ${LV[k]<0?'off':'fire'}">${flame(LV[k])}${k=='off'?'NO FLAME':c.toUpperCase()+' FLAME'}</div>`:`<div class="c time">${clock}${c}</div>`};
 (async()=>{fs.mkdirSync(out,{recursive:true});const b=await chromium.launch(),pg=await b.newPage({viewport:{width:1080,height:1350}});
 for(let i=0;i<post.slides.length;i++){const s=post.slides[i];sd=101+i*37;let o=0;
  const box=(t,x,y,size,rot,j,cls='')=>`<div class="p ${cls}" data-j="${j}" style="left:${x}px;top:${y}px;font-size:${size}px;line-height:1.22;transform:translate(-50%,-50%) rotate(${rot}deg);padding:${size*.5}px ${size*.7}px ${size*.36}px;white-space:nowrap"><span>${t.replace(/\n/g,'<br>')}</span></div>`;
  const h=s.headline.replace(/\*(.+?)\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
- await pg.setContent(`<style>${css}</style><img class="bg" style="transform:translateY(${s.shift||0}px) scale(${1+2*(s.shift||0)/1350})" src="data:image/jpeg;base64,${b64(path.join(dir,s.image))}"><div class="sh"></div><div class="kc">KARLH COOKS</div><div class="hw">${stroke()}<div class="h" style="font-size:${s.size||118}px">${h}</div></div>${(s.tags||[]).map((t,k)=>box(t[0],t[1],t[2],t[3]||31,(k%2?1.6:-1.8),6)).join('')}${s.note?box(s.note,s.nx||540,s.ny||1216,s.ns||42,s.nr??-1.2,11,'n'):''}${s.save?'<div class="save">Save this recipe</div>':''}`);
+ await pg.setContent(`<style>${css}</style>${s.band?`<div class="dark"></div><img class="band" style="width:${s.bw||860}px" src="data:image/jpeg;base64,${b64(path.join(dir,s.band))}">`:[`top:${(s.drop||0)-1349}px;transform:scaleY(-1)`,`top:${s.drop||0}px`].slice(s.drop?0:1).map(t=>`<img class="bg" style="${t}" src="data:image/jpeg;base64,${b64(path.join(dir,s.image))}">`).join('')+'<div class="sh"></div>'}<div class="kc">KARLH COOKS</div><div class="hw">${stroke()}<div class="h" style="font-size:${s.size||118}px">${h}</div></div>${s.tiles?`<div class="grid" style="--h:${s.th||236}px">${s.tiles.map(t=>`<div class="t"><img src="data:image/jpeg;base64,${b64(path.join(dir,t[0]))}"><b>${t[1]}</b>${t[3]?`<i>${t[3]}</i>`:''}${t[2]?`<em>${t[2]}</em>`:''}</div>`).join('')}</div>`:''}${s.chart?`<table>${s.chart.map((r,k)=>`<tr>${r.map((c,m)=>`<td>${k&&m==2?(LV[c.toLowerCase()]>0?flame(LV[c.toLowerCase()],'#d8391f','#d9cbaa'):'')+(c=='Off'?'No flame':c):c}</td>`).join('')}</tr>`).join('')}</table>`:''}${s.chips?`<div class="chips" style="top:${s.cy||1040}px">${s.chips.map(chip).join('')}</div>`:''}${(s.tags||[]).map((t,k)=>box(t[0],t[1],t[2],t[3]||31,(k%2?1.6:-1.8),6)).join('')}${s.note?box(s.note,s.nx||540,s.ny||1216,s.ns||42,s.nr??-1.2,11,'n'):''}${s.save?'<div class="save">Save this recipe</div>':''}`);
  await pg.evaluate(()=>document.fonts.ready);
  const ds=await pg.$$eval('.p',e=>e.map(x=>[x.offsetWidth,x.offsetHeight,+x.dataset.j]));
  const sv=ds.map(d=>paper(o++,...d));await pg.evaluate(v=>document.querySelectorAll('.p').forEach((e,i)=>e.insertAdjacentHTML('afterbegin',v[i])),sv);
- const bad=await pg.$$eval('.hw,.p,.save',e=>e.map(x=>{const r=x.getBoundingClientRect();return r.left<8||r.right>1072||r.top<8||r.bottom>1346?[x.className,x.innerText,Math.round(r.left),Math.round(r.right),Math.round(r.bottom)]:0}).filter(Boolean));
+ const bad=await pg.$$eval('.hw,.p,.save,.chips,.t,table',e=>e.map(x=>{const r=x.getBoundingClientRect();return r.left<8||r.right>1072||r.top<8||r.bottom>1346?[x.className,x.innerText,Math.round(r.left),Math.round(r.right),Math.round(r.bottom)]:0}).filter(Boolean));
  if(bad.length)console.log('EDGE',i+1,JSON.stringify(bad));
  await pg.waitForTimeout(120);await pg.screenshot({path:path.join(out,`${i+1}.jpg`),type:'jpeg',quality:94});}
 await b.close()})();
