@@ -1,0 +1,236 @@
+{
+ "char_kavin": {
+  "file": "char/char_kavin.jpg",
+  "label": "Kavin, the one who cooks",
+  "look": "tiny toy man, curly black hair, thick eyebrows, short stubble, light blue shirt with rolled sleeves, dark blue trousers, brown sandals"
+ },
+ "char_nila": {
+  "file": "char/char_nila.jpg",
+  "label": "Nila, the best friend",
+  "look": "tiny toy woman, long loose wavy black hair, beige ribbed henley top, thin gold chain with pendant, blue jeans"
+ },
+ "ing_rice_seeraga_samba": {
+  "file": "ing/ing_rice_seeraga_samba.jpg",
+  "label": "Seeraga samba rice, raw"
+ },
+ "ing_coconut_milk": {
+  "file": "ing/ing_coconut_milk.jpg",
+  "label": "Coconut milk"
+ },
+ "ing_ghee": {
+  "file": "ing/ing_ghee.jpg",
+  "label": "Ghee"
+ },
+ "ing_coconut_oil": {
+  "file": "ing/ing_coconut_oil.jpg",
+  "label": "Coconut oil"
+ },
+ "ing_cashews": {
+  "file": "ing/ing_cashews.jpg",
+  "label": "Cashews, raw"
+ },
+ "ing_salt": {
+  "file": "ing/ing_salt.jpg",
+  "label": "Salt"
+ },
+ "ing_onion_sliced": {
+  "file": "ing/ing_onion_sliced.jpg",
+  "label": "Onion, sliced"
+ },
+ "ing_green_chilli": {
+  "file": "ing/ing_green_chilli.jpg",
+  "label": "Green chilli"
+ },
+ "ing_ginger_garlic_paste": {
+  "file": "ing/ing_ginger_garlic_paste.jpg",
+  "label": "Ginger-garlic paste"
+ },
+ "ing_curd": {
+  "file": "ing/ing_curd.jpg",
+  "label": "Curd"
+ },
+ "ing_mint": {
+  "file": "ing/ing_mint.jpg",
+  "label": "Mint (pudina)"
+ },
+ "ing_coriander": {
+  "file": "ing/ing_coriander.jpg",
+  "label": "Coriander (kothamalli)"
+ },
+ "spice_cinnamon": {
+  "file": "spice/spice_cinnamon.jpg",
+  "label": "Cinnamon (pattai)"
+ },
+ "spice_cardamom": {
+  "file": "spice/spice_cardamom.jpg",
+  "label": "Cardamom (elakkai)"
+ },
+ "spice_cloves": {
+  "file": "spice/spice_cloves.jpg",
+  "label": "Cloves (kirambu)"
+ },
+ "spice_star_anise": {
+  "file": "spice/spice_star_anise.jpg",
+  "label": "Star anise (annasi poo)"
+ },
+ "spice_bay_leaf": {
+  "file": "spice/spice_bay_leaf.jpg",
+  "label": "Bay leaf (brinji ilai)"
+ },
+ "spice_mace": {
+  "file": "spice/spice_mace.jpg",
+  "label": "Mace (jathipathri)"
+ },
+ "side_mutton_chukka": {
+  "file": "side/side_mutton_chukka.jpg",
+  "label": "Mutton chukka"
+ },
+ "side_chicken_pepper_fry": {
+  "file": "side/side_chicken_pepper_fry.jpg",
+  "label": "Chicken pepper fry"
+ },
+ "side_chicken_gravy": {
+  "file": "side/side_chicken_gravy.jpg",
+  "label": "Chicken gravy"
+ },
+ "side_onion_raita": {
+  "file": "side/side_onion_raita.jpg",
+  "label": "Onion raita"
+ },
+ "side_dalcha": {
+  "file": "side/side_dalcha.jpg",
+  "label": "Dalcha"
+ },
+ "side_boiled_eggs": {
+  "file": "side/side_boiled_eggs.jpg",
+  "label": "Boiled eggs"
+ },
+ "pose_kavin_basket": {
+  "file": "pose/pose_kavin_basket.jpg",
+  "label": "Kavin with a shopping basket"
+ },
+ "pose_kavin_onion": {
+  "file": "pose/pose_kavin_onion.jpg",
+  "label": "Kavin with a cut onion"
+ },
+ "pose_kavin_star_anise": {
+  "file": "pose/pose_kavin_star_anise.jpg",
+  "label": "Kavin hugging a star anise"
+ },
+ "pose_kavin_clock": {
+  "file": "pose/pose_kavin_clock.jpg",
+  "label": "Kavin with a clock"
+ },
+ "pose_kavin_nila_pointing": {
+  "file": "pose/pose_kavin_nila_pointing.jpg",
+  "label": "Nila points, Kavin looks at her"
+ },
+ "ware_brass_pot": {
+  "file": "ware/ware_brass_pot.jpg",
+  "label": "Brass pot"
+ },
+ "ware_brass_pot_lid": {
+  "file": "ware/ware_brass_pot_lid.jpg",
+  "label": "Brass pot with steel lid"
+ },
+ "ware_gas_stove": {
+  "file": "ware/ware_gas_stove.jpg",
+  "label": "Gas stove, two burners"
+ },
+ "ware_dosa_tawa": {
+  "file": "ware/ware_dosa_tawa.jpg",
+  "label": "Dosa tawa"
+ },
+ "ware_mixing_bowl": {
+  "file": "ware/ware_mixing_bowl.jpg",
+  "label": "Steel mixing bowl"
+ },
+ "ware_strainer": {
+  "file": "ware/ware_strainer.jpg",
+  "label": "Steel strainer"
+ },
+ "ware_milk_jug": {
+  "file": "ware/ware_milk_jug.jpg",
+  "label": "Steel jug"
+ },
+ "ware_ghee_ladle": {
+  "file": "ware/ware_ghee_ladle.jpg",
+  "label": "Brass ghee ladle"
+ },
+ "ware_wooden_spatula": {
+  "file": "ware/ware_wooden_spatula.jpg",
+  "label": "Wooden spatula"
+ },
+ "ware_tiffin_box": {
+  "file": "ware/ware_tiffin_box.jpg",
+  "label": "Steel tiffin lunch box"
+ },
+ "ware_wooden_block": {
+  "file": "ware/ware_wooden_block.jpg",
+  "label": "Wooden block Kavin stands on"
+ },
+ "set_kitchen_stove": {
+  "file": "set/set_kitchen_stove.jpg",
+  "label": "Empty kitchen, use as reference"
+ },
+ "scene_ghee_rice_cover": {
+  "file": "scene/scene_ghee_rice_cover.jpg",
+  "label": "Cover: eating together"
+ },
+ "scene_ghee_rice_step01_soak_rice": {
+  "file": "scene/scene_ghee_rice_step01_soak_rice.jpg",
+  "label": "Washing rice"
+ },
+ "scene_ghee_rice_step02_coconut_milk": {
+  "file": "scene/scene_ghee_rice_step02_coconut_milk.jpg",
+  "label": "Squeezing coconut milk"
+ },
+ "scene_ghee_rice_step03_cashews": {
+  "file": "scene/scene_ghee_rice_step03_cashews.jpg",
+  "label": "Frying 10 cashews"
+ },
+ "scene_ghee_rice_step04_spices": {
+  "file": "scene/scene_ghee_rice_step04_spices.jpg",
+  "label": "Six spices in ghee"
+ },
+ "scene_ghee_rice_step05_onion_chilli": {
+  "file": "scene/scene_ghee_rice_step05_onion_chilli.jpg",
+  "label": "Onion and chilli"
+ },
+ "scene_ghee_rice_step06_ginger_garlic": {
+  "file": "scene/scene_ghee_rice_step06_ginger_garlic.jpg",
+  "label": "Ginger-garlic paste"
+ },
+ "scene_ghee_rice_step07_curd_leaves": {
+  "file": "scene/scene_ghee_rice_step07_curd_leaves.jpg",
+  "label": "Curd, mint, coriander"
+ },
+ "scene_ghee_rice_step08_coconut_milk_in": {
+  "file": "scene/scene_ghee_rice_step08_coconut_milk_in.jpg",
+  "label": "Pouring coconut milk"
+ },
+ "scene_ghee_rice_step09_rice_in": {
+  "file": "scene/scene_ghee_rice_step09_rice_in.jpg",
+  "label": "Rice into the milk"
+ },
+ "scene_ghee_rice_step10_lid_on": {
+  "file": "scene/scene_ghee_rice_step10_lid_on.jpg",
+  "label": "Closing the lid"
+ },
+ "scene_ghee_rice_step11_dum": {
+  "file": "scene/scene_ghee_rice_step11_dum.jpg",
+  "label": "Dum on the tawa"
+ },
+ "scene_ghee_rice_step12_last_ghee": {
+  "file": "scene/scene_ghee_rice_step12_last_ghee.jpg",
+  "label": "Last ghee on top"
+ },
+ "scene_ghee_rice_pack_lunch": {
+  "file": "scene/scene_ghee_rice_pack_lunch.jpg",
+  "label": "Cashew heart lunch box"
+ },
+ "scene_ghee_rice_ending": {
+  "file": "scene/scene_ghee_rice_ending.jpg",
+  "label": "Empty box, happy Nila"
+ }
+}

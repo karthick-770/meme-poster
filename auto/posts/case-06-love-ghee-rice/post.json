@@ -2,7 +2,10 @@
  "slug": "case-06-love-ghee-rice",
  "title": "Coconut milk ghee rice: you are my best friend",
  "theme": "one-sided love, he makes her favourite dish and packs her lunch",
- "characters": "him.jpg and her.jpg (toy figurines)",
+ "characters": [
+  "char_kavin",
+  "char_nila"
+ ],
  "bright": 1.08,
  "sources": [
   "https://www.youtube.com/watch?v=k536UXwVb0Y",
@@ -13,47 +16,47 @@
  "vidiq_post": "2e9ed466-a8f3-4852-8178-355b08f102b4",
  "slides": [
   {
-   "image": "raw/v3_1_11.jpg",
+   "image": "scene_ghee_rice_cover",
    "headline": "“YOU ARE MY\n*BEST FRIEND.”*",
    "size": 108,
    "note": "So he is making her favourite dish:\ncoconut milk ghee rice.",
    "ns": 46,
-   "ny": 1240,
-   "drop": 45
+   "ny": 1252,
+   "drop": 125
   },
   {
-   "band": "raw/w2_5.jpg",
+   "band": "pose_kavin_basket",
    "bw": 800,
    "headline": "*INGREDIENTS*",
    "size": 104,
    "tiles": [
     [
-     "raw/i/rice_21.jpg",
+     "ing_rice_seeraga_samba",
      "Seeraga samba rice",
      "1 cup (200 g)"
     ],
     [
-     "raw/i/milk_7.jpg",
+     "ing_coconut_milk",
      "Coconut milk",
      "1¾ cups (420 ml)"
     ],
     [
-     "raw/i/ghee_7.jpg",
+     "ing_ghee",
      "Ghee",
      "2 tbsp"
     ],
     [
-     "raw/i/oil_7.jpg",
+     "ing_coconut_oil",
      "Coconut oil",
      "1 tbsp"
     ],
     [
-     "raw/i/cashew_7.jpg",
+     "ing_cashews",
      "Cashews",
      "10"
     ],
     [
-     "raw/i/salt_7.jpg",
+     "ing_salt",
      "Salt",
      "¾ tsp"
     ]
@@ -64,38 +67,38 @@
    "ny": 1165
   },
   {
-   "band": "raw/w3_5.jpg",
+   "band": "pose_kavin_onion",
    "bw": 800,
    "headline": "*FRESH THINGS*",
    "size": 100,
    "tiles": [
     [
-     "raw/i/onion_21.jpg",
+     "ing_onion_sliced",
      "Onion",
      "1 small, thin slices"
     ],
     [
-     "raw/i/chilli_7.jpg",
+     "ing_green_chilli",
      "Green chilli",
      "1, slit"
     ],
     [
-     "raw/i/ggp_7.jpg",
+     "ing_ginger_garlic_paste",
      "Ginger-garlic paste",
      "1 tbsp"
     ],
     [
-     "raw/i/curd_7.jpg",
+     "ing_curd",
      "Curd",
      "2 tbsp"
     ],
     [
-     "raw/i/mint_7.jpg",
+     "ing_mint",
      "Mint, chopped",
      "1 tbsp"
     ],
     [
-     "raw/i/coriander_7.jpg",
+     "ing_coriander",
      "Coriander, chopped",
      "2 tbsp"
     ]
@@ -106,43 +109,43 @@
    "ny": 1165
   },
   {
-   "band": "raw/w4_5.jpg",
+   "band": "pose_kavin_star_anise",
    "bw": 680,
    "headline": "*ALL 6 SPICES*",
    "size": 100,
    "tiles": [
     [
-     "raw/i/cinnamon_7.jpg",
+     "spice_cinnamon",
      "Cinnamon",
      "1 inch",
      "pattai"
     ],
     [
-     "raw/i/cardamom_7.jpg",
+     "spice_cardamom",
      "Cardamom",
      "2",
      "elakkai"
     ],
     [
-     "raw/i/clove_8.jpg",
+     "spice_cloves",
      "Cloves",
      "2",
      "kirambu"
     ],
     [
-     "raw/i/star_8.jpg",
+     "spice_star_anise",
      "Star anise",
      "1 small",
      "annasi poo"
     ],
     [
-     "raw/i/bay_7.jpg",
+     "spice_bay_leaf",
      "Bay leaf",
      "1",
      "brinji ilai"
     ],
     [
-     "raw/i/mace_11.jpg",
+     "spice_mace",
      "Mace",
      "1 tiny piece",
      "jathipathri"
@@ -154,7 +157,7 @@
    "ny": 1200
   },
   {
-   "image": "raw/v3_5_11.jpg",
+   "image": "scene_ghee_rice_step01_soak_rice",
    "headline": "STEP 1: *SOAK THE RICE*",
    "size": 92,
    "chips": [
@@ -163,12 +166,13 @@
    ],
    "note": "Wash 1 cup rice in water, 3 times.\nCover it with fresh water. Soak 20 minutes.\nThen drain all the water.",
    "ns": 41,
-   "ny": 1208,
-   "cy": 1062,
-   "nr": -0.6
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 20
   },
   {
-   "image": "raw/v3_6_11.jpg",
+   "image": "scene_ghee_rice_step02_coconut_milk",
    "headline": "STEP 2: *COCONUT MILK*",
    "size": 88,
    "chips": [
@@ -176,13 +180,13 @@
    ],
    "note": "Grind 1 cup grated coconut + ¾ cup warm water.\nSqueeze through a cloth. Grind the coconut again,\n2 more times, with ½ cup water each time.\nYou need 1¾ cups. Less? Add water.",
    "ns": 39,
-   "ny": 1190,
-   "cy": 1010,
+   "ny": 1212,
+   "cy": 1052,
    "nr": -0.6,
-   "drop": 95
+   "drop": 30
   },
   {
-   "image": "raw/v3_7_12.jpg",
+   "image": "scene_ghee_rice_step03_cashews",
    "headline": "STEP 3: *FRY THE CASHEWS*",
    "size": 78,
    "chips": [
@@ -191,13 +195,13 @@
    ],
    "note": "Heavy pot: 1 tbsp ghee + 1 tbsp coconut oil.\nPut in 10 cashews. Keep stirring.\nGolden? Take them out. Keep for the end.",
    "ns": 41,
-   "ny": 1208,
-   "cy": 1062,
+   "ny": 1240,
+   "cy": 1103,
    "nr": -0.6,
-   "drop": 75
+   "drop": 45
   },
   {
-   "image": "raw/fix_8.jpg",
+   "image": "scene_ghee_rice_step04_spices",
    "headline": "STEP 4: *SPICES IN*",
    "size": 86,
    "chips": [
@@ -206,13 +210,13 @@
    ],
    "note": "Same pot, same ghee.\nPut in all 6 spices together.\nReady when you can smell them.",
    "ns": 41,
-   "ny": 1238,
-   "cy": 1096,
+   "ny": 1240,
+   "cy": 1103,
    "nr": -0.6,
-   "drop": 45
+   "drop": 65
   },
   {
-   "image": "raw/fix_9.jpg",
+   "image": "scene_ghee_rice_step05_onion_chilli",
    "headline": "STEP 5: *ONION + CHILLI*",
    "size": 84,
    "chips": [
@@ -221,13 +225,13 @@
    ],
    "note": "Put in 1 sliced onion + 1 slit green chilli.\nKeep stirring.\nReady when the onion looks like glass. Not brown!",
    "ns": 40,
-   "ny": 1208,
-   "cy": 1062,
+   "ny": 1240,
+   "cy": 1103,
    "nr": -0.6,
-   "drop": 60
+   "drop": -55
   },
   {
-   "image": "raw/fix_10.jpg",
+   "image": "scene_ghee_rice_step06_ginger_garlic",
    "headline": "STEP 6: *GINGER-GARLIC*",
    "size": 84,
    "chips": [
@@ -236,12 +240,13 @@
    ],
    "note": "Put in 1 tbsp ginger-garlic paste.\nStir all the time, so it does not stick.\nReady when the raw smell is gone.",
    "ns": 41,
-   "ny": 1208,
-   "cy": 1062,
-   "nr": -0.6
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 90
   },
   {
-   "image": "raw/v3_11_11.jpg",
+   "image": "scene_ghee_rice_step07_curd_leaves",
    "headline": "STEP 7: *CURD + LEAVES*",
    "size": 84,
    "chips": [
@@ -250,13 +255,13 @@
    ],
    "note": "Put in 2 tbsp curd,\n2 tbsp coriander and 1 tbsp mint.\nMix well.",
    "ns": 41,
-   "ny": 1208,
-   "cy": 1062,
+   "ny": 1240,
+   "cy": 1103,
    "nr": -0.6,
-   "drop": 55
+   "drop": 65
   },
   {
-   "image": "raw/v3_12_11.jpg",
+   "image": "scene_ghee_rice_step08_coconut_milk_in",
    "headline": "STEP 8: *POUR THE MILK*",
    "size": 82,
    "chips": [
@@ -265,12 +270,13 @@
    ],
    "note": "Pour in 1¾ cups coconut milk. Add ¾ tsp salt.\nStir. Wait till it boils.\nTaste it: it should be a little salty.",
    "ns": 41,
-   "ny": 1208,
-   "cy": 1062,
-   "nr": -0.6
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 65
   },
   {
-   "image": "raw/v3_13_21.jpg",
+   "image": "scene_ghee_rice_step09_rice_in",
    "headline": "STEP 9: *RICE IN*",
    "size": 104,
    "chips": [
@@ -279,13 +285,13 @@
    ],
    "note": "Put in the drained rice.\nStir once, slowly.\nWait till it boils again.",
    "ns": 41,
-   "ny": 1208,
-   "cy": 1062,
+   "ny": 1240,
+   "cy": 1103,
    "nr": -0.6,
-   "drop": 90
+   "drop": 55
   },
   {
-   "image": "raw/v3_14_21.jpg",
+   "image": "scene_ghee_rice_step10_lid_on",
    "headline": "STEP 10: *LID ON*",
    "size": 104,
    "chips": [
@@ -294,13 +300,13 @@
    ],
    "note": "Close the lid. Cook 5 minutes.\nOpen: rice and milk are at the same level.\nStir once, gently, to the bottom.",
    "ns": 41,
-   "ny": 1208,
-   "cy": 1062,
+   "ny": 1240,
+   "cy": 1103,
    "nr": -0.6,
-   "drop": 70
+   "drop": 20
   },
   {
-   "image": "raw/v3_15_33.jpg",
+   "image": "scene_ghee_rice_step11_dum",
    "headline": "STEP 11: *DUM*",
    "size": 116,
    "chips": [
@@ -309,12 +315,12 @@
    ],
    "note": "Hot dosa tawa under the pot. Tight lid.\nLowest flame: 10 minutes.\nFlame off. Wait 10 more minutes.\nDo not open the lid!",
    "ns": 41,
-   "ny": 1200,
-   "cy": 1036,
+   "ny": 1212,
+   "cy": 1052,
    "nr": -0.6
   },
   {
-   "image": "raw/v3_16_11.jpg",
+   "image": "scene_ghee_rice_step12_last_ghee",
    "headline": "STEP 12: *LAST GHEE*",
    "size": 98,
    "chips": [
@@ -322,13 +328,14 @@
    ],
    "note": "Open the lid. Pour 1 tbsp ghee on top.\nLoosen the rice with a fork, very gently.\nPut the fried cashews on top.",
    "ns": 41,
-   "ny": 1208,
-   "cy": 1062,
+   "ny": 1240,
+   "cy": 1103,
    "nr": -0.6,
    "drop": 25
   },
   {
-   "image": "raw/v3_17_11.jpg",
+   "image": "scene_ghee_rice_pack_lunch",
+   "drop": 55,
    "headline": "PACK *HER LUNCH*",
    "size": 104,
    "note": "Fill a clean, dry box while the rice is hot.\nClose it tight.\nEat it the same day, at lunch.",
@@ -336,34 +343,34 @@
    "ny": 1200
   },
   {
-   "band": "raw/w18_5.jpg",
+   "band": "pose_kavin_nila_pointing",
    "bw": 850,
    "th": 270,
    "headline": "*GOES WELL WITH*",
    "size": 94,
    "tiles": [
     [
-     "raw/i/mutton_7.jpg",
+     "side_mutton_chukka",
      "Mutton chukka"
     ],
     [
-     "raw/i/pepper_7.jpg",
+     "side_chicken_pepper_fry",
      "Chicken pepper fry"
     ],
     [
-     "raw/i/gravy_7.jpg",
+     "side_chicken_gravy",
      "Chicken gravy"
     ],
     [
-     "raw/i/raita_7.jpg",
+     "side_onion_raita",
      "Onion raita"
     ],
     [
-     "raw/i/dalcha_7.jpg",
+     "side_dalcha",
      "Dalcha"
     ],
     [
-     "raw/i/egg_7.jpg",
+     "side_boiled_eggs",
      "Boiled eggs"
     ]
    ],
@@ -373,7 +380,7 @@
    "ny": 1165
   },
   {
-   "band": "raw/w19_5.jpg",
+   "band": "pose_kavin_clock",
    "bw": 690,
    "headline": "*FLAME + TIME*",
    "size": 96,
@@ -466,7 +473,7 @@
    ]
   },
   {
-   "image": "raw/v3_20_21.jpg",
+   "image": "scene_ghee_rice_ending",
    "headline": "SHE ATE *EVERYTHING!*",
    "size": 90,
    "drop": 30,
