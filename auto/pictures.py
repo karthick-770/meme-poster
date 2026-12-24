@@ -5,8 +5,8 @@ python3 auto/pictures.py auto/posts/NAME/post.json characters        first, the 
 python3 auto/pictures.py auto/posts/NAME/post.json 1:11 2:11 2:12    slide:seed, any number
 
 The cloud network adds the access key. Set CF_ACCOUNT_ID (it is in the Notion post log, not here).
-FLUX.2 klein 4B costs about 160 of the 10,000 free daily units per picture; the news page shares them.
-Keep one post under 3,000 units (about 18 pictures).
+FLUX.2 klein 4B costs about 120 of the 10,000 free daily units per picture; the news page shares them.
+Keep one post under 2,500 units (about 18 pictures). "look" in post.json replaces LOOK.
 """
 import base64, json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -20,7 +20,7 @@ LOOK = (" Realistic cinematic food photograph, portrait format, macro miniature 
         " Dark empty background in the top quarter, empty table at the bottom. No text, no letters.")
 
 
-def make(prompt, out, refs=(), seed=11, w=1088, h=1360):
+def make(prompt, out, refs=(), seed=11, w=896, h=1120):
     url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CF_ACCOUNT_ID']}/ai/run/{MODEL}"
     cmd = ["curl", "-sS", "--max-time", "120", "-X", "POST", url]
     for k, v in (("prompt", prompt), ("width", w), ("height", h), ("seed", seed)):
@@ -46,7 +46,7 @@ def main():
     def one(a):
         n, seed = map(int, a.split(":")); s = post["slides"][n - 1]
         refs = [d / "characters.jpg"] + [d / r for r in s.get("refs", [])]
-        p = f"Using the two toy figurines from the reference image ({post['characters']}), make a new scene: {s['scene']}" + LOOK
+        p = f"Using the two toy figurines from the reference image ({post['characters']}), make a new scene: {s['scene']}" + post.get("look", LOOK)
         return a, make(p, d / f"raw/{n}_{seed}.jpg", refs, seed)
     with ThreadPoolExecutor(4) as ex:
         for r in ex.map(one, sys.argv[2:]):

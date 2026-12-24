@@ -6,7 +6,7 @@ const b64=f=>fs.readFileSync(f).toString('base64');
 const font=(n,p,w)=>`@font-face{font-family:${n};font-weight:${w};src:url(data:font/woff2;base64,${b64(path.join(F,p))})}`;
 const css=font('Brush',process.env.BRUSH||'knewave-latin-400-normal.woff2',400)+font('Hand','kalam-latin-400-normal.woff2',400)+font('Head','montserrat-latin-600-normal.woff2',600)+`
 *{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;overflow:hidden;position:relative;background:#000}
-.bg{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;filter:brightness(1.2) contrast(.98) saturate(1.06)}
+.bg{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover;filter:brightness(${post.bright||1.2}) contrast(.98) saturate(1.06)}
 .sh{position:absolute;inset:0;background:linear-gradient(#0009 0,#0003 26%,#0000 38%,#0000 74%,#0006 100%)}
 .kc{position:absolute;top:44px;width:100%;text-align:center;font:600 28px Head;letter-spacing:.06em;color:#f3ece2}
 .hw{position:absolute;top:96px;left:50%;transform:translateX(-50%) rotate(-4deg);display:inline-block;white-space:nowrap}
@@ -29,7 +29,7 @@ const paper=(o,w,h,j)=>`<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none">
 for(let i=0;i<post.slides.length;i++){const s=post.slides[i];sd=101+i*37;let o=0;
  const box=(t,x,y,size,rot,j,cls='')=>`<div class="p ${cls}" data-j="${j}" style="left:${x}px;top:${y}px;font-size:${size}px;line-height:1.22;transform:translate(-50%,-50%) rotate(${rot}deg);padding:${size*.5}px ${size*.7}px ${size*.36}px;white-space:nowrap"><span>${t.replace(/\n/g,'<br>')}</span></div>`;
  const h=s.headline.replace(/\*(.+?)\*/g,'<b>$1</b>').replace(/\n/g,'<br>');
- await pg.setContent(`<style>${css}</style><img class="bg" src="data:image/jpeg;base64,${b64(path.join(dir,s.image))}"><div class="sh"></div><div class="kc">KARLH COOKS</div><div class="hw">${stroke()}<div class="h" style="font-size:${s.size||118}px">${h}</div></div>${(s.tags||[]).map((t,k)=>box(t[0],t[1],t[2],t[3]||31,(k%2?1.6:-1.8),6)).join('')}${s.note?box(s.note,s.nx||540,s.ny||1216,s.ns||42,s.nr??-1.2,11,'n'):''}${s.save?'<div class="save">Save this recipe</div>':''}`);
+ await pg.setContent(`<style>${css}</style><img class="bg" style="transform:translateY(${s.shift||0}px) scale(${1+2*(s.shift||0)/1350})" src="data:image/jpeg;base64,${b64(path.join(dir,s.image))}"><div class="sh"></div><div class="kc">KARLH COOKS</div><div class="hw">${stroke()}<div class="h" style="font-size:${s.size||118}px">${h}</div></div>${(s.tags||[]).map((t,k)=>box(t[0],t[1],t[2],t[3]||31,(k%2?1.6:-1.8),6)).join('')}${s.note?box(s.note,s.nx||540,s.ny||1216,s.ns||42,s.nr??-1.2,11,'n'):''}${s.save?'<div class="save">Save this recipe</div>':''}`);
  await pg.evaluate(()=>document.fonts.ready);
  const ds=await pg.$$eval('.p',e=>e.map(x=>[x.offsetWidth,x.offsetHeight,+x.dataset.j]));
  const sv=ds.map(d=>paper(o++,...d));await pg.evaluate(v=>document.querySelectorAll('.p').forEach((e,i)=>e.insertAdjacentHTML('afterbegin',v[i])),sv);
