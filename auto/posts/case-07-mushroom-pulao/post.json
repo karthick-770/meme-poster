@@ -1,0 +1,454 @@
+{
+ "slug": "case-07-mushroom-pulao",
+ "title": "Mushroom pulao: what's cooking today?",
+ "theme": "old couple, he asks the same question every day, she makes him cook",
+ "characters": [
+  "char_thatha",
+  "char_paati",
+  "char_kavin",
+  "char_nila"
+ ],
+ "bright": 1.08,
+ "sources": [
+  "https://www.youtube.com/watch?v=ohzdcBujwEM",
+  "https://www.youtube.com/watch?v=Yysi-yTN024",
+  "https://www.youtube.com/watch?v=57qz5Opyu68"
+ ],
+ "slides": [
+  {
+   "image": "scene_pulao_cover",
+   "headline": "“WHAT'S COOKING\n*TODAY?”*",
+   "size": 104,
+   "note": "He asks her this.\nEvery. Single. Day.",
+   "ns": 48,
+   "ny": 1245,
+   "drop": -75
+  },
+  {
+   "image": "scene_pulao_you_cook",
+   "headline": "“YOU COOK *TODAY!”*",
+   "size": 98,
+   "note": "She is tired of that question.\nSo she handed him the ladle.",
+   "ns": 46,
+   "ny": 1245,
+   "drop": -105
+  },
+  {
+   "image": "scene_pulao_memory",
+   "headline": "THEN HE *REMEMBERED*",
+   "size": 86,
+   "note": "Years ago he made her mushroom pulao.\nShe loved it. So he makes it again.",
+   "ns": 45,
+   "ny": 1235,
+   "drop": 50
+  },
+  {
+   "band": "pose_thatha_mushroom",
+   "bw": 640,
+   "headline": "*INGREDIENTS*",
+   "size": 104,
+   "tiles": [
+    [
+     "ing_rice_basmati",
+     "Basmati rice",
+     "1 cup (200 g)"
+    ],
+    [
+     "ing_mushrooms",
+     "Button mushrooms",
+     "200 g"
+    ],
+    [
+     "ing_water",
+     "Water",
+     "1 cup (250 ml)"
+    ],
+    [
+     "ing_ghee",
+     "Ghee",
+     "2 tbsp"
+    ],
+    [
+     "ing_coconut_oil",
+     "Cooking oil",
+     "1 tbsp"
+    ],
+    [
+     "ing_salt",
+     "Salt",
+     "1 tsp"
+    ]
+   ],
+   "note": "Enough for 2 people.\nMeasure the rice and the\nwater with the same cup.",
+   "ns": 41,
+   "nx": 350,
+   "ny": 1165
+  },
+  {
+   "band": "pose_paati_coriander",
+   "bw": 640,
+   "headline": "*FRESH THINGS*",
+   "size": 100,
+   "tiles": [
+    [
+     "ing_onion_sliced",
+     "Onion",
+     "1 big, thin slices"
+    ],
+    [
+     "ing_green_chillies_2",
+     "Green chillies",
+     "2, slit"
+    ],
+    [
+     "ing_ginger_garlic_paste",
+     "Ginger-garlic paste",
+     "1 tbsp"
+    ],
+    [
+     "ing_mint",
+     "Mint, chopped",
+     "2 tbsp"
+    ],
+    [
+     "ing_coriander",
+     "Coriander, chopped",
+     "2 tbsp"
+    ]
+   ],
+   "note": "Keep everything ready first.\nThen light the stove.\nKids: cook with an adult.",
+   "ns": 41,
+   "nx": 350,
+   "ny": 1165
+  },
+  {
+   "band": "pose_thatha_cinnamon",
+   "bw": 560,
+   "headline": "*ALL 5 SPICES*",
+   "size": 100,
+   "tiles": [
+    [
+     "spice_cinnamon",
+     "Cinnamon",
+     "1 inch",
+     "pattai"
+    ],
+    [
+     "spice_cardamom",
+     "Cardamom",
+     "2",
+     "elakkai"
+    ],
+    [
+     "spice_cloves",
+     "Cloves",
+     "2",
+     "kirambu"
+    ],
+    [
+     "spice_star_anise",
+     "Star anise",
+     "1",
+     "annasi poo"
+    ],
+    [
+     "spice_bay_leaf",
+     "Bay leaf",
+     "1",
+     "brinji ilai"
+    ]
+   ],
+   "note": "Put all 5 on one plate.\nThey go in together.",
+   "ns": 41,
+   "nx": 350,
+   "ny": 1190
+  },
+  {
+   "image": "scene_pulao_step01_soak_rice",
+   "headline": "STEP 1: *SOAK THE RICE*",
+   "size": 92,
+   "chips": [
+    "Off",
+    "30 MIN"
+   ],
+   "note": "Wash 1 cup basmati rice in water, 3 times.\nCover it with fresh water. Soak 30 minutes.\nThen drain all the water.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "scene_pulao_step02_mushrooms",
+   "headline": "STEP 2: *CLEAN MUSHROOMS*",
+   "size": 76,
+   "chips": [
+    "Off"
+   ],
+   "note": "Rinse 200 g mushrooms quickly. Do not soak them,\nthey drink water. Wipe them dry.\nCut each one in half.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -75
+  },
+  {
+   "image": "scene_pulao_step03_spices",
+   "headline": "STEP 3: *SPICES IN*",
+   "size": 92,
+   "chips": [
+    "Low",
+    "30 SEC"
+   ],
+   "note": "Open cooker: 1 tbsp oil + 2 tbsp ghee.\nPut in all 5 spices together.\nReady when you can smell them.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -55
+  },
+  {
+   "image": "scene_pulao_step04_onion",
+   "headline": "STEP 4: *ONION + CHILLI*",
+   "size": 84,
+   "chips": [
+    "Medium",
+    "3 MIN"
+   ],
+   "note": "Put in 1 sliced onion + 2 slit green chillies.\nKeep stirring.\nReady when the onion is soft. Not brown!",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "scene_pulao_step05_ginger_garlic",
+   "headline": "STEP 5: *GINGER-GARLIC*",
+   "size": 84,
+   "chips": [
+    "Low",
+    "2 MIN"
+   ],
+   "note": "Put in 1 tbsp ginger-garlic paste.\nStir all the time, so it does not stick.\nReady when the raw smell is gone.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 55
+  },
+  {
+   "image": "scene_pulao_step06_fry_mushrooms",
+   "headline": "STEP 6: *MUSHROOMS IN*",
+   "size": 86,
+   "chips": [
+    "Medium",
+    "5 MIN"
+   ],
+   "note": "Put in the mushrooms + 1 tsp salt. Keep stirring.\nReady when they are soft and let out water.\nKeep that water. It has all the taste.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 55
+  },
+  {
+   "image": "scene_pulao_step07_rice_leaves",
+   "headline": "STEP 7: *RICE + LEAVES*",
+   "size": 86,
+   "chips": [
+    "Low",
+    "1 MIN"
+   ],
+   "note": "Put in the drained rice,\n2 tbsp mint and 2 tbsp coriander.\nMix gently, so the rice does not break.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 75
+  },
+  {
+   "image": "scene_pulao_step08_water",
+   "headline": "STEP 8: *ADD WATER*",
+   "size": 96,
+   "chips": [
+    "Medium"
+   ],
+   "note": "Pour in 1 cup water. Only 1 cup:\nthe mushrooms gave water too.\nStir once. Taste: it should be a little salty.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -85
+  },
+  {
+   "image": "scene_pulao_step09_whistle",
+   "headline": "STEP 9: *ONE WHISTLE*",
+   "size": 92,
+   "chips": [
+    "Medium",
+    "1 WHISTLE"
+   ],
+   "note": "Close the lid. Put the whistle on top.\nMedium flame. Wait for 1 whistle.\nThen switch the flame off.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 40
+  },
+  {
+   "image": "scene_pulao_step10_wait",
+   "headline": "STEP 10: *DON'T OPEN!*",
+   "size": 88,
+   "chips": [
+    "Off",
+    "10 MIN"
+   ],
+   "note": "Do not touch the lid for 10 minutes.\nOpen only when all the steam is gone by itself.\nKids: an adult opens the cooker.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -20
+  },
+  {
+   "image": "scene_pulao_step11_fluff",
+   "headline": "STEP 11: *FLUFF IT*",
+   "size": 100,
+   "chips": [
+    "Off"
+   ],
+   "note": "Loosen the rice with a fork, very gently.\nTake out the big spices.\nServe it hot.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 60
+  },
+  {
+   "band": "pose_thatha_paati_pointing",
+   "bw": 700,
+   "th": 270,
+   "headline": "*GOES WELL WITH*",
+   "size": 94,
+   "tiles": [
+    [
+     "side_onion_raita",
+     "Onion raita"
+    ],
+    [
+     "side_chicken_gravy",
+     "Chicken gravy"
+    ],
+    [
+     "side_chicken_pepper_fry",
+     "Chicken pepper fry"
+    ],
+    [
+     "side_vatha_kuzhambu",
+     "Vatha kuzhambu"
+    ],
+    [
+     "side_appalam",
+     "Appalam"
+    ],
+    [
+     "side_boiled_eggs",
+     "Boiled eggs"
+    ]
+   ],
+   "note": "She picks onion raita.\nWhat is your pick?",
+   "ns": 43,
+   "nx": 290,
+   "ny": 1165
+  },
+  {
+   "band": "pose_thatha_clock",
+   "bw": 600,
+   "headline": "*FLAME + TIME*",
+   "size": 96,
+   "save": true,
+   "chart": [
+    [
+     "STEP",
+     "DO THIS",
+     "FLAME",
+     "TIME"
+    ],
+    [
+     "1",
+     "Soak the rice",
+     "Off",
+     "30 min"
+    ],
+    [
+     "2",
+     "Clean the mushrooms",
+     "Off",
+     "–"
+    ],
+    [
+     "3",
+     "5 spices",
+     "Low",
+     "30 sec"
+    ],
+    [
+     "4",
+     "Onion + chilli",
+     "Medium",
+     "3 min"
+    ],
+    [
+     "5",
+     "Ginger-garlic paste",
+     "Low",
+     "2 min"
+    ],
+    [
+     "6",
+     "Mushrooms + salt",
+     "Medium",
+     "5 min"
+    ],
+    [
+     "7",
+     "Rice + leaves",
+     "Low",
+     "1 min"
+    ],
+    [
+     "8",
+     "Water, 1 cup",
+     "Medium",
+     "–"
+    ],
+    [
+     "9",
+     "Lid + whistle",
+     "Medium",
+     "1 whistle"
+    ],
+    [
+     "10",
+     "Wait, lid closed",
+     "Off",
+     "10 min"
+    ],
+    [
+     "11",
+     "Fluff and serve",
+     "Off",
+     "–"
+    ]
+   ]
+  },
+  {
+   "image": "scene_pulao_ending",
+   "headline": "AND *TOMORROW?*",
+   "size": 112,
+   "note": "“So... what's cooking tomorrow?” he asked.\nWho asks this in your house? Tag them!",
+   "ns": 43,
+   "ny": 1248,
+   "drop": 25
+  }
+ ]
+}

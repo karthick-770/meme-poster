@@ -232,5 +232,123 @@
  "scene_ghee_rice_ending": {
   "file": "scene/scene_ghee_rice_ending.jpg",
   "label": "Empty box, happy Nila"
+ },
+ "char_thatha": {
+  "file": "char/char_thatha.jpg",
+  "label": "Thatha: Kavin, many years later",
+  "look": "same man as char_kavin, grey curly hair and stubble, white sleeveless vest, blue checked lungi, brown sandals"
+ },
+ "char_paati": {
+  "file": "char/char_paati.jpg",
+  "label": "Paati: Nila, many years later",
+  "look": "same woman as char_nila, grey hair in a low bun with jasmine, red bindi, neat maroon kurta, cream trousers and dupatta"
+ },
+ "ing_rice_basmati": {
+  "file": "ing/ing_rice_basmati.jpg",
+  "label": "Basmati rice, raw"
+ },
+ "ing_mushrooms": {
+  "file": "ing/ing_mushrooms.jpg",
+  "label": "Button mushrooms"
+ },
+ "ing_water": {
+  "file": "ing/ing_water.jpg",
+  "label": "1 cup water"
+ },
+ "ing_green_chillies_2": {
+  "file": "ing/ing_green_chillies_2.jpg",
+  "label": "2 green chillies, slit"
+ },
+ "side_vatha_kuzhambu": {
+  "file": "side/side_vatha_kuzhambu.jpg",
+  "label": "Vatha kuzhambu"
+ },
+ "side_appalam": {
+  "file": "side/side_appalam.jpg",
+  "label": "Appalam"
+ },
+ "set_kitchen_cooker": {
+  "file": "set/set_kitchen_cooker.jpg",
+  "label": "Empty kitchen with pressure cooker"
+ },
+ "pose_thatha_mushroom": {
+  "file": "pose/pose_thatha_mushroom.jpg",
+  "label": "Thatha hugs a mushroom"
+ },
+ "pose_paati_coriander": {
+  "file": "pose/pose_paati_coriander.jpg",
+  "label": "Paati with coriander"
+ },
+ "pose_thatha_cinnamon": {
+  "file": "pose/pose_thatha_cinnamon.jpg",
+  "label": "Thatha smells cinnamon"
+ },
+ "pose_thatha_paati_pointing": {
+  "file": "pose/pose_thatha_paati_pointing.jpg",
+  "label": "Paati points, Thatha looks at her"
+ },
+ "pose_thatha_clock": {
+  "file": "pose/pose_thatha_clock.jpg",
+  "label": "Thatha with a clock"
+ },
+ "scene_pulao_memory": {
+  "file": "scene/scene_pulao_memory.jpg",
+  "label": "Memory: young Kavin feeds Nila"
+ },
+ "scene_pulao_cover": {
+  "file": "scene/scene_pulao_cover.jpg",
+  "label": "What is cooking today?"
+ },
+ "scene_pulao_you_cook": {
+  "file": "scene/scene_pulao_you_cook.jpg",
+  "label": "You cook today!"
+ },
+ "scene_pulao_step01_soak_rice": {
+  "file": "scene/scene_pulao_step01_soak_rice.jpg",
+  "label": "Washing basmati rice"
+ },
+ "scene_pulao_step02_mushrooms": {
+  "file": "scene/scene_pulao_step02_mushrooms.jpg",
+  "label": "Cleaning mushrooms"
+ },
+ "scene_pulao_step03_spices": {
+  "file": "scene/scene_pulao_step03_spices.jpg",
+  "label": "Five spices in ghee"
+ },
+ "scene_pulao_step04_onion": {
+  "file": "scene/scene_pulao_step04_onion.jpg",
+  "label": "Onion and 2 chillies"
+ },
+ "scene_pulao_step05_ginger_garlic": {
+  "file": "scene/scene_pulao_step05_ginger_garlic.jpg",
+  "label": "Ginger-garlic paste"
+ },
+ "scene_pulao_step06_fry_mushrooms": {
+  "file": "scene/scene_pulao_step06_fry_mushrooms.jpg",
+  "label": "Frying mushrooms"
+ },
+ "scene_pulao_step07_rice_leaves": {
+  "file": "scene/scene_pulao_step07_rice_leaves.jpg",
+  "label": "Rice, mint, coriander"
+ },
+ "scene_pulao_step08_water": {
+  "file": "scene/scene_pulao_step08_water.jpg",
+  "label": "One cup of water"
+ },
+ "scene_pulao_step09_whistle": {
+  "file": "scene/scene_pulao_step09_whistle.jpg",
+  "label": "One whistle"
+ },
+ "scene_pulao_step10_wait": {
+  "file": "scene/scene_pulao_step10_wait.jpg",
+  "label": "Do not open yet"
+ },
+ "scene_pulao_step11_fluff": {
+  "file": "scene/scene_pulao_step11_fluff.jpg",
+  "label": "Fluffing with a fork"
+ },
+ "scene_pulao_ending": {
+  "file": "scene/scene_pulao_ending.jpg",
+  "label": "And tomorrow?"
  }
 }
