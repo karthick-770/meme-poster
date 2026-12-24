@@ -350,5 +350,17 @@
  "scene_pulao_ending": {
   "file": "scene/scene_pulao_ending.jpg",
   "label": "And tomorrow?"
+ },
+ "side_veg_kurma": {
+  "file": "side/side_veg_kurma.jpg",
+  "label": "Vegetable kurma"
+ },
+ "side_gobi_65": {
+  "file": "side/side_gobi_65.jpg",
+  "label": "Gobi 65"
+ },
+ "scene_pulao_step07_mint_coriander": {
+  "file": "scene/scene_pulao_step07_mint_coriander.jpg",
+  "label": "Mint and coriander go in"
  }
 }

@@ -1,5 +1,6 @@
 {
  "slug": "case-07-mushroom-pulao",
+ "vidiq_post": "9e726cdc-006f-4858-8a6d-2cde0b0e462e",
  "title": "Mushroom pulao: what's cooking today?",
  "theme": "old couple, he asks the same question every day, she makes him cook",
  "characters": [
@@ -14,7 +15,6 @@
   "https://www.youtube.com/watch?v=Yysi-yTN024",
   "https://www.youtube.com/watch?v=57qz5Opyu68"
  ],
- "vidiq_post": "9e726cdc-006f-4858-8a6d-2cde0b0e462e",
  "slides": [
   {
    "image": "scene_pulao_cover",
@@ -109,12 +109,12 @@
     [
      "ing_mint",
      "Mint, chopped",
-     "2 tbsp"
+     "3 tbsp"
     ],
     [
      "ing_coriander",
      "Coriander, chopped",
-     "2 tbsp"
+     "3 tbsp"
     ]
    ],
    "note": "Keep everything ready first.\nThen light the stove.\nKids: cook with an adult.",
@@ -252,28 +252,28 @@
    "drop": 55
   },
   {
-   "image": "scene_pulao_step07_rice_leaves",
-   "headline": "STEP 7: *RICE + LEAVES*",
-   "size": 86,
+   "image": "scene_pulao_step07_mint_coriander",
+   "headline": "STEP 7: *MINT + CORIANDER*",
+   "size": 70,
    "chips": [
     "Low",
     "1 MIN"
    ],
-   "note": "Put in the drained rice,\n2 tbsp mint and 2 tbsp coriander.\nMix gently, so the rice does not break.",
+   "note": "Put in 2 tbsp mint + 2 tbsp coriander.\nKeep 1 tbsp of each for the end.\nStir 1 minute, till it smells fresh.",
    "ns": 41,
    "ny": 1240,
    "cy": 1103,
    "nr": -0.6,
-   "drop": 75
+   "drop": -62
   },
   {
    "image": "scene_pulao_step08_water",
-   "headline": "STEP 8: *ADD WATER*",
-   "size": 96,
+   "headline": "STEP 8: *RICE + WATER*",
+   "size": 86,
    "chips": [
     "Medium"
    ],
-   "note": "Pour in 1 cup water. Only 1 cup:\nthe mushrooms gave water too.\nStir once. Taste: it should be a little salty.",
+   "note": "Put in the drained rice. Mix gently.\nPour in 1 cup water. Mushrooms gave water too.\nStir once. Taste: it should be a little salty.",
    "ns": 41,
    "ny": 1240,
    "cy": 1103,
@@ -317,12 +317,12 @@
    "chips": [
     "Off"
    ],
-   "note": "Loosen the rice with a fork, very gently.\nTake out the big spices.\nServe it hot.",
+   "note": "Loosen the rice gently with a fork.\nTake out the big spices. Sprinkle 1 tbsp mint\nand 1 tbsp coriander on top. Serve hot.",
    "ns": 41,
    "ny": 1240,
    "cy": 1103,
    "nr": -0.6,
-   "drop": 60
+   "drop": -30
   },
   {
    "band": "pose_thatha_paati_pointing",
@@ -336,6 +336,14 @@
      "Onion raita"
     ],
     [
+     "side_veg_kurma",
+     "Vegetable kurma"
+    ],
+    [
+     "side_gobi_65",
+     "Gobi 65"
+    ],
+    [
      "side_chicken_gravy",
      "Chicken gravy"
     ],
@@ -344,16 +352,8 @@
      "Chicken pepper fry"
     ],
     [
-     "side_vatha_kuzhambu",
-     "Vatha kuzhambu"
-    ],
-    [
-     "side_appalam",
-     "Appalam"
-    ],
-    [
-     "side_boiled_eggs",
-     "Boiled eggs"
+     "side_mutton_chukka",
+     "Mutton chukka"
     ]
    ],
    "note": "She picks onion raita.\nWhat is your pick?",
@@ -412,13 +412,13 @@
     ],
     [
      "7",
-     "Rice + leaves",
+     "Mint + coriander",
      "Low",
      "1 min"
     ],
     [
      "8",
-     "Water, 1 cup",
+     "Rice + 1 cup water",
      "Medium",
      "–"
     ],
@@ -436,7 +436,7 @@
     ],
     [
      "11",
-     "Fluff and serve",
+     "Fluff + mint, coriander",
      "Off",
      "–"
     ]
@@ -448,8 +448,8 @@
    "size": 112,
    "note": "“So... what's cooking tomorrow?” he asked.\nWho asks this in your house? Tag them!",
    "ns": 43,
-   "ny": 1248,
-   "drop": 25
+   "ny": 1252,
+   "drop": 72
   }
  ]
 }
