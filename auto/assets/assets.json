@@ -582,5 +582,77 @@
  "set_aaya_kitchen_pot": {
   "file": "set/set_aaya_kitchen_pot.jpg",
   "label": "old home kitchen, rice pot on stove"
+ },
+ "spice_moong_dal": {
+  "file": "spice/spice_moong_dal.jpg",
+  "label": "moong dal (pasi paruppu)"
+ },
+ "spice_toor_dal": {
+  "file": "spice/spice_toor_dal.jpg",
+  "label": "toor dal (thuvaram paruppu)"
+ },
+ "ing_cashews_12": {
+  "file": "ing/ing_cashews_12.jpg",
+  "label": "12 cashews"
+ },
+ "ing_ginger_chopped": {
+  "file": "ing/ing_ginger_chopped.jpg",
+  "label": "chopped ginger"
+ },
+ "spice_asafoetida": {
+  "file": "spice/spice_asafoetida.jpg",
+  "label": "asafoetida (perungayam)"
+ },
+ "ing_tomatoes_2": {
+  "file": "ing/ing_tomatoes_2.jpg",
+  "label": "2 ripe tomatoes"
+ },
+ "ing_brinjals_3": {
+  "file": "ing/ing_brinjals_3.jpg",
+  "label": "3 small brinjals"
+ },
+ "ing_tamarind": {
+  "file": "ing/ing_tamarind.jpg",
+  "label": "small ball of tamarind"
+ },
+ "spice_sambar_powder": {
+  "file": "spice/spice_sambar_powder.jpg",
+  "label": "sambar powder"
+ },
+ "spice_fenugreek": {
+  "file": "spice/spice_fenugreek.jpg",
+  "label": "fenugreek (vendhayam)"
+ },
+ "side_medu_vadai": {
+  "file": "side/side_medu_vadai.jpg",
+  "label": "medu vadai"
+ },
+ "side_coconut_chutney": {
+  "file": "side/side_coconut_chutney.jpg",
+  "label": "coconut chutney"
+ },
+ "side_gothsu": {
+  "file": "side/side_gothsu.jpg",
+  "label": "brinjal gothsu"
+ },
+ "side_tomato_chutney": {
+  "file": "side/side_tomato_chutney.jpg",
+  "label": "tomato chutney"
+ },
+ "side_rava_kesari": {
+  "file": "side/side_rava_kesari.jpg",
+  "label": "rava kesari"
+ },
+ "side_filter_coffee": {
+  "file": "side/side_filter_coffee.jpg",
+  "label": "filter coffee"
+ },
+ "set_amma_kitchen_kadai": {
+  "file": "set/set_amma_kitchen_kadai.jpg",
+  "label": "bright morning kitchen, kadai"
+ },
+ "set_amma_kitchen_cooker": {
+  "file": "set/set_amma_kitchen_cooker.jpg",
+  "label": "bright morning kitchen, open cooker"
  }
 }
