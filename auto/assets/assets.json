@@ -566,5 +566,21 @@
  "set_aaya_kitchen_cooker": {
   "file": "set/set_aaya_kitchen_cooker.jpg",
   "label": "old home kitchen, open cooker"
+ },
+ "ing_tomatoes_3": {
+  "file": "ing/ing_tomatoes_3.jpg",
+  "label": "3 ripe tomatoes"
+ },
+ "ing_onions_2": {
+  "file": "ing/ing_onions_2.jpg",
+  "label": "2 medium onions, chopped"
+ },
+ "spice_coriander_powder": {
+  "file": "spice/spice_coriander_powder.jpg",
+  "label": "coriander powder (malli thool)"
+ },
+ "set_aaya_kitchen_pot": {
+  "file": "set/set_aaya_kitchen_pot.jpg",
+  "label": "old home kitchen, rice pot on stove"
  }
 }
