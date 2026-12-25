@@ -518,5 +518,53 @@
  "scene_chukka_mutton_in": {
   "file": "scene/scene_chukka_mutton_in.jpg",
   "label": "Cooked mutton into the kadai"
+ },
+ "ing_tomatoes_4": {
+  "file": "ing/ing_tomatoes_4.jpg",
+  "label": "4 ripe tomatoes"
+ },
+ "ing_rice_ponni": {
+  "file": "ing/ing_rice_ponni.jpg",
+  "label": "raw ponni rice"
+ },
+ "ing_garlic_5": {
+  "file": "ing/ing_garlic_5.jpg",
+  "label": "5 peeled garlic cloves"
+ },
+ "spice_mustard_seeds": {
+  "file": "spice/spice_mustard_seeds.jpg",
+  "label": "mustard seeds (kadugu)"
+ },
+ "spice_chana_dal": {
+  "file": "spice/spice_chana_dal.jpg",
+  "label": "chana dal (kadalai paruppu)"
+ },
+ "spice_urad_dal": {
+  "file": "spice/spice_urad_dal.jpg",
+  "label": "split urad dal (ulutham paruppu)"
+ },
+ "spice_chilli_powder": {
+  "file": "spice/spice_chilli_powder.jpg",
+  "label": "red chilli powder"
+ },
+ "side_potato_fry": {
+  "file": "side/side_potato_fry.jpg",
+  "label": "potato fry (urulai varuval)"
+ },
+ "side_vadagam": {
+  "file": "side/side_vadagam.jpg",
+  "label": "fried rice vadagam"
+ },
+ "side_potato_chips": {
+  "file": "side/side_potato_chips.jpg",
+  "label": "potato chips"
+ },
+ "set_aaya_kitchen_kadai": {
+  "file": "set/set_aaya_kitchen_kadai.jpg",
+  "label": "old home kitchen, kadai on stove"
+ },
+ "set_aaya_kitchen_cooker": {
+  "file": "set/set_aaya_kitchen_cooker.jpg",
+  "label": "old home kitchen, open cooker"
  }
 }
