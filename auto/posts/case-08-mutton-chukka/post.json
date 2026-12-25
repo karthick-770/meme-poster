@@ -7,12 +7,13 @@
   "char_nila"
  ],
  "bright": 1.08,
+ "vidiq_post": "677e38cc-9c5f-4489-8be5-b60f3ef84794",
  "sources": [
+  "https://www.youtube.com/watch?v=g7RSC1j67Vw",
+  "https://www.youtube.com/watch?v=b1K9SSflcgE",
   "https://www.tamilnadutourism.tn.gov.in/food/mutton-chukka",
   "https://www.essenceoflife-food.com/2021/05/madurai-mutton-chukka-varuval.html"
  ],
- "vidiq_post": "677e38cc-9c5f-4489-8be5-b60f3ef84794",
- "scheduled": "2027-01-02T19:00:00+05:30",
  "slides": [
   {
    "image": "scene_chukka_cover",
@@ -50,16 +51,11 @@
     [
      "ing_turmeric",
      "Turmeric",
-     "¼ tsp"
+     "½ tsp"
     ],
     [
      "ing_salt",
      "Salt",
-     "1 tsp"
-    ],
-    [
-     "ing_coconut_oil",
-     "Cooking oil",
      "1 tsp"
     ],
     [
@@ -68,7 +64,7 @@
      "1 cup (250 ml)"
     ]
    ],
-   "note": "Enough for 3 to 4 people.\nKeep everything ready first.\nThen light the stove.",
+   "note": "Enough for 3 to 4 people.\nThe mutton cooks first.\nNo masala in the cooker!",
    "ns": 41,
    "nx": 370,
    "ny": 1165
@@ -167,7 +163,7 @@
    "ny": 1165
   },
   {
-   "image": "scene_chukka_step01_wash_mutton",
+   "image": "scene_chukka_wash_mutton",
    "headline": "STEP 1: *WASH MUTTON*",
    "size": 92,
    "chips": [
@@ -181,14 +177,58 @@
    "drop": 55
   },
   {
-   "image": "scene_chukka_step02_roast_spices",
-   "headline": "STEP 2: *ROAST SPICES*",
+   "image": "scene_chukka_plain_mutton_cooker",
+   "headline": "STEP 2: *COOKER FIRST*",
+   "size": 88,
+   "chips": [
+    "Off"
+   ],
+   "note": "Put in the mutton, 2 tsp ginger-garlic paste,\n½ tsp turmeric, 1 tsp salt and 1 cup water.\nMix. No masala now.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -25
+  },
+  {
+   "image": "scene_chukka_five_whistles",
+   "headline": "STEP 3: *5 WHISTLES*",
+   "size": 94,
+   "chips": [
+    "Medium",
+    "5 WHISTLES"
+   ],
+   "note": "Close the lid. Put the whistle on top.\nMedium flame. Count 5 whistles.\nThen switch the flame off.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -60
+  },
+  {
+   "image": "scene_chukka_soft_mutton",
+   "headline": "STEP 4: *IS IT SOFT?*",
+   "size": 94,
+   "chips": [
+    "Off",
+    "10 MIN"
+   ],
+   "note": "Wait 10 minutes. Steam gone? An adult opens it.\nPress a piece: it must break easily. Still hard?\n3 more whistles. Keep the water!",
+   "ns": 40,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -60
+  },
+  {
+   "image": "scene_chukka_roast_spices",
+   "headline": "STEP 5: *ROAST SPICES*",
    "size": 90,
    "chips": [
     "Low",
     "3 MIN"
    ],
-   "note": "Dry kadai, no oil. Put in all the spices\n+ 1 sprig curry leaves. Keep stirring.\nReady when it smells good. Do not burn it!",
+   "note": "Dry kadai, no oil. Put in all 7 spices.\nKeep stirring.\nReady when it smells good. Do not burn it!",
    "ns": 41,
    "ny": 1240,
    "cy": 1103,
@@ -196,8 +236,8 @@
    "drop": -40
   },
   {
-   "image": "scene_chukka_step03_grind",
-   "headline": "STEP 3: *GRIND IT*",
+   "image": "scene_chukka_grind",
+   "headline": "STEP 6: *GRIND IT*",
    "size": 104,
    "chips": [
     "Off",
@@ -211,67 +251,8 @@
    "drop": 35
   },
   {
-   "image": "scene_chukka_step04_mix_mutton",
-   "headline": "STEP 4: *MIX IT*",
-   "size": 108,
-   "chips": [
-    "Off"
-   ],
-   "note": "Cooker: mutton + all the masala + 1 tsp salt\n+ 2 tsp ginger-garlic paste + ¼ tsp turmeric\n+ 1 tsp oil. Mix till every piece is brown.",
-   "ns": 41,
-   "ny": 1240,
-   "cy": 1103,
-   "nr": -0.6,
-   "drop": -90
-  },
-  {
-   "image": "scene_chukka_step05_water_lid",
-   "headline": "STEP 5: *WATER + LID*",
-   "size": 92,
-   "chips": [
-    "Medium",
-    "1 WHISTLE"
-   ],
-   "note": "Pour in 1 cup water. Stir once.\nClose the lid. Put the whistle on top.\nWait for 1 whistle.",
-   "ns": 41,
-   "ny": 1240,
-   "cy": 1103,
-   "nr": -0.6,
-   "drop": -60
-  },
-  {
-   "image": "scene_chukka_step06_low_flame",
-   "headline": "STEP 6: *FLAME LOW*",
-   "size": 96,
-   "chips": [
-    "Low",
-    "8 MIN"
-   ],
-   "note": "After the first whistle, turn the flame low.\nCook 8 more minutes.\nThen switch the flame off.",
-   "ns": 41,
-   "ny": 1240,
-   "cy": 1103,
-   "nr": -0.6,
-   "drop": -105
-  },
-  {
-   "image": "scene_chukka_step07_check_soft",
-   "headline": "STEP 7: *IS IT SOFT?*",
-   "size": 94,
-   "chips": [
-    "Off",
-    "10 MIN"
-   ],
-   "note": "Wait 10 minutes. Steam gone? An adult opens it.\nPress a piece: it must break easily.\nStill hard? Lid on, 3 more whistles.",
-   "ns": 40,
-   "ny": 1240,
-   "cy": 1103,
-   "nr": -0.6,
-   "drop": 45
-  },
-  {
-   "image": "scene_chukka_step08_fennel",
-   "headline": "STEP 8: *FENNEL IN*",
+   "image": "scene_chukka_fennel",
+   "headline": "STEP 7: *FENNEL IN*",
    "size": 96,
    "chips": [
     "Medium",
@@ -285,8 +266,8 @@
    "drop": -20
   },
   {
-   "image": "scene_chukka_step09_small_onions",
-   "headline": "STEP 9: *SMALL ONIONS*",
+   "image": "scene_chukka_small_onions",
+   "headline": "STEP 8: *SMALL ONIONS*",
    "size": 88,
    "chips": [
     "Medium",
@@ -300,14 +281,44 @@
    "drop": -80
   },
   {
-   "image": "scene_chukka_step10_fry_dry",
-   "headline": "STEP 10: *FRY TILL DRY*",
+   "image": "scene_chukka_masala_in",
+   "headline": "STEP 9: *MASALA IN*",
+   "size": 96,
+   "chips": [
+    "Low",
+    "1 MIN"
+   ],
+   "note": "Turn the flame low.\nPut in all the chukka masala.\nStir all the time, or it burns.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 85
+  },
+  {
+   "image": "scene_chukka_mutton_in",
+   "headline": "STEP 10: *MUTTON IN*",
+   "size": 92,
+   "chips": [
+    "Medium",
+    "5 MIN"
+   ],
+   "note": "Put in the cooked mutton with all its water.\nMix well. Let it boil.\nThat water has all the taste.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 42
+  },
+  {
+   "image": "scene_chukka_fry_dry",
+   "headline": "STEP 11: *FRY TILL DRY*",
    "size": 84,
    "chips": [
     "Medium",
-    "10–12 MIN"
+    "8–10 MIN"
    ],
-   "note": "Put in the mutton with all its gravy.\nStir and scrape the bottom every minute.\nReady when it is dark brown and dry.",
+   "note": "Stir and scrape the bottom every minute.\nThe water slowly goes away.\nReady when it is dark brown and dry.",
    "ns": 41,
    "ny": 1240,
    "cy": 1103,
@@ -315,8 +326,8 @@
    "drop": -40
   },
   {
-   "image": "scene_chukka_step11_coriander",
-   "headline": "STEP 11: *CORIANDER*",
+   "image": "scene_chukka_coriander",
+   "headline": "STEP 12: *CORIANDER*",
    "size": 92,
    "chips": [
     "Off"
@@ -386,60 +397,66 @@
     ],
     [
      "2",
-     "Roast the spices",
-     "Low",
-     "3 min"
-    ],
-    [
-     "3",
-     "Cool and grind",
-     "Off",
-     "5 min"
-    ],
-    [
-     "4",
-     "Mix in the cooker",
+     "Mutton + water in cooker",
      "Off",
      "–"
     ],
     [
-     "5",
-     "Water + lid",
+     "3",
+     "Lid + whistle",
      "Medium",
-     "1 whistle"
+     "5 whistles"
     ],
     [
-     "6",
-     "Turn the flame low",
-     "Low",
-     "8 min"
-    ],
-    [
-     "7",
+     "4",
      "Wait, then check",
      "Off",
      "10 min"
     ],
     [
-     "8",
-     "Oil, fennel, leaves",
+     "5",
+     "Roast the spices",
+     "Low",
+     "3 min"
+    ],
+    [
+     "6",
+     "Cool and grind",
+     "Off",
+     "5 min"
+    ],
+    [
+     "7",
+     "Oil, fennel, curry leaves",
      "Medium",
      "30 sec"
     ],
     [
-     "9",
+     "8",
      "Small onions",
      "Medium",
      "5 min"
     ],
     [
+     "9",
+     "Chukka masala",
+     "Low",
+     "1 min"
+    ],
+    [
      "10",
-     "Fry till dry",
+     "Mutton + its water",
      "Medium",
-     "10–12 min"
+     "5 min"
     ],
     [
      "11",
+     "Fry till dry",
+     "Medium",
+     "8–10 min"
+    ],
+    [
+     "12",
      "Coriander on top",
      "Off",
      "–"

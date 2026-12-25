@@ -447,50 +447,6 @@
   "file": "scene/scene_chukka_promise.jpg",
   "label": "Pinky promise"
  },
- "scene_chukka_step01_wash_mutton": {
-  "file": "scene/scene_chukka_step01_wash_mutton.jpg",
-  "label": "Washing mutton"
- },
- "scene_chukka_step02_roast_spices": {
-  "file": "scene/scene_chukka_step02_roast_spices.jpg",
-  "label": "Dry roasting the spices"
- },
- "scene_chukka_step03_grind": {
-  "file": "scene/scene_chukka_step03_grind.jpg",
-  "label": "Coarse masala in the mixie"
- },
- "scene_chukka_step04_mix_mutton": {
-  "file": "scene/scene_chukka_step04_mix_mutton.jpg",
-  "label": "Mutton and masala"
- },
- "scene_chukka_step05_water_lid": {
-  "file": "scene/scene_chukka_step05_water_lid.jpg",
-  "label": "One cup of water"
- },
- "scene_chukka_step06_low_flame": {
-  "file": "scene/scene_chukka_step06_low_flame.jpg",
-  "label": "Turning the flame low"
- },
- "scene_chukka_step07_check_soft": {
-  "file": "scene/scene_chukka_step07_check_soft.jpg",
-  "label": "Is the mutton soft?"
- },
- "scene_chukka_step08_fennel": {
-  "file": "scene/scene_chukka_step08_fennel.jpg",
-  "label": "Fennel and curry leaves"
- },
- "scene_chukka_step09_small_onions": {
-  "file": "scene/scene_chukka_step09_small_onions.jpg",
-  "label": "Small onions"
- },
- "scene_chukka_step10_fry_dry": {
-  "file": "scene/scene_chukka_step10_fry_dry.jpg",
-  "label": "Frying till dry"
- },
- "scene_chukka_step11_coriander": {
-  "file": "scene/scene_chukka_step11_coriander.jpg",
-  "label": "Coriander on top"
- },
  "scene_chukka_ending": {
   "file": "scene/scene_chukka_ending.jpg",
   "label": "She shares one piece"
@@ -498,5 +454,69 @@
  "ing_curry_leaves_1": {
   "file": "ing/ing_curry_leaves_1.jpg",
   "label": "Curry leaves, 1 sprig"
+ },
+ "scene_chukka_wash_mutton": {
+  "file": "scene/scene_chukka_wash_mutton.jpg",
+  "label": "Washing mutton"
+ },
+ "scene_chukka_roast_spices": {
+  "file": "scene/scene_chukka_roast_spices.jpg",
+  "label": "Dry roasting the spices"
+ },
+ "scene_chukka_grind": {
+  "file": "scene/scene_chukka_grind.jpg",
+  "label": "Coarse masala in the mixie"
+ },
+ "scene_chukka_mutton_with_masala": {
+  "file": "scene/scene_chukka_mutton_with_masala.jpg",
+  "label": "Mutton and masala"
+ },
+ "scene_chukka_water_on_masala_mutton": {
+  "file": "scene/scene_chukka_water_on_masala_mutton.jpg",
+  "label": "One cup of water"
+ },
+ "scene_chukka_turn_flame_low": {
+  "file": "scene/scene_chukka_turn_flame_low.jpg",
+  "label": "Turning the flame low"
+ },
+ "scene_chukka_soft_mutton_in_gravy": {
+  "file": "scene/scene_chukka_soft_mutton_in_gravy.jpg",
+  "label": "Is the mutton soft?"
+ },
+ "scene_chukka_fennel": {
+  "file": "scene/scene_chukka_fennel.jpg",
+  "label": "Fennel and curry leaves"
+ },
+ "scene_chukka_small_onions": {
+  "file": "scene/scene_chukka_small_onions.jpg",
+  "label": "Small onions"
+ },
+ "scene_chukka_fry_dry": {
+  "file": "scene/scene_chukka_fry_dry.jpg",
+  "label": "Frying till dry"
+ },
+ "scene_chukka_coriander": {
+  "file": "scene/scene_chukka_coriander.jpg",
+  "label": "Coriander on top"
+ },
+ "scene_chukka_plain_mutton_cooker": {
+  "file": "scene/scene_chukka_plain_mutton_cooker.jpg",
+  "label": "Plain mutton, turmeric, water"
+ },
+ "scene_chukka_five_whistles": {
+  "file": "scene/scene_chukka_five_whistles.jpg",
+  "label": "Five whistles"
+ },
+ "scene_chukka_soft_mutton": {
+  "file": "scene/scene_chukka_soft_mutton.jpg",
+  "label": "Soft plain mutton in broth"
+ },
+ "scene_chukka_masala_in": {
+  "file": "scene/scene_chukka_masala_in.jpg",
+  "label": "Masala onto the onions"
+ },
+ "scene_chukka_mutton_in": {
+  "file": "scene/scene_chukka_mutton_in.jpg",
+  "label": "Cooked mutton into the kadai"
  }
 }
