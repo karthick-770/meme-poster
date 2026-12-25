@@ -3,9 +3,14 @@ import json, os, sys
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 D = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets')
 
+PRIVATE = os.path.join(os.path.dirname(os.path.dirname(D)), 'drafts', 'assets')  # real people: ignored by git, never commit
+
 def path(name):
-    """File of a named asset, e.g. path('spice_star_anise')."""
-    return os.path.join(D, json.load(open(os.path.join(D, 'assets.json')))[name]['file'])
+    """File of a named asset, e.g. path('spice_star_anise'). Looks in the public library, then in the private one."""
+    for d in (D, PRIVATE):
+        j = os.path.join(d, 'assets.json')
+        if os.path.exists(j) and name in (A := json.load(open(j))): return os.path.join(d, A[name]['file'])
+    raise KeyError(name)
 
 if __name__ == '__main__':
     A = json.load(open(os.path.join(D, 'assets.json')))

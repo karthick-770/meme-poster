@@ -21,4 +21,4 @@ For @karlh.cooks. No pasting: Claude makes the pictures with a free service, wri
 9. **Publish only after the owner's own yes to that draft.** Then check it is live, add `posted` to `post.json`, and add one line to the Notion post log.
 10. Commit and push to this branch.
 
-The owner allowed the characters Kavin and Nila (also as Thatha and Paati) to be public here (2026-12-24). Ask before committing any other character based on pictures the owner sent. Nothing secret goes in this public repository.
+The owner allowed the characters Kavin and Nila (also as Thatha and Paati) to be public here (2026-12-24). Ask before committing any other character based on pictures the owner sent. **Miniatures of real people in the owner's life** (2026-12-25) are in the private library `drafts/assets/` (`char_p01_...` to `char_p15_...`, index `PEOPLE_INDEX.jpg`; ignored by git, `assets.path()` finds them). Never commit them, their photos, names or how they are related. Use one only in a story the owner asked for with that person, keep the jokes kind, and never show them drunk, hurt, ashamed or made fun of for their looks. Nothing secret goes in this public repository.
