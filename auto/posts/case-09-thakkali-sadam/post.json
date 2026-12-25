@@ -1,0 +1,483 @@
+{
+ "slug": "case-09-thakkali-sadam",
+ "title": "Thakkali sadam: Aaya, I hate tomatoes!",
+ "theme": "a grandmother and a small boy who hates tomatoes; she lets him help and he asks for one more plate",
+ "bright": 1.08,
+ "sources": [
+  "https://www.youtube.com/watch?v=zvubs5PoHK4",
+  "https://www.steffisrecipes.com/2017/01/thakkali-sadam-tomato-rice-recipe.html",
+  "https://www.youtube.com/watch?v=n7Qr8_D9OPc",
+  "https://www.sharmispassions.com/how-to-cook-rice-in-open-pot-draining-method/"
+ ],
+ "slides": [
+  {
+   "image": "scene_tomato_cover",
+   "headline": "“AAYA, I HATE\n*TOMATOES!*”",
+   "size": 108,
+   "note": "Aaya did not argue.\nShe just smiled.",
+   "ns": 48,
+   "ny": 1240
+  },
+  {
+   "image": "scene_tomato_help",
+   "headline": "*THEN COOK* WITH ME",
+   "size": 84,
+   "note": "“Okay,” she said. “Today you help me.”\nSo: thakkali sadam, the way Aaya makes it.",
+   "ns": 43,
+   "ny": 1240
+  },
+  {
+   "band": "pose_kid_tomato",
+   "bw": 560,
+   "tw": 238,
+   "th": 150,
+   "headline": "*WHAT WE NEED*",
+   "size": 104,
+   "tiles": [
+    [
+     "ing_rice_ponni",
+     "Ponni rice",
+     "1 cup"
+    ],
+    [
+     "ing_water",
+     "Water",
+     "5 cups"
+    ],
+    [
+     "ing_tomatoes_3",
+     "Ripe tomatoes",
+     "3"
+    ],
+    [
+     "ing_onions_2",
+     "Onions, chopped",
+     "2 medium"
+    ],
+    [
+     "ing_garlic_5",
+     "Garlic, crushed",
+     "5 cloves"
+    ],
+    [
+     "ing_green_chilli",
+     "Green chilli, slit",
+     "1"
+    ],
+    [
+     "ing_salt",
+     "Salt",
+     "1½ tsp"
+    ],
+    [
+     "ing_gingelly_oil",
+     "Gingelly oil",
+     "3 tbsp + 1 tsp"
+    ],
+    [
+     "ing_ghee",
+     "Ghee",
+     "1 tsp"
+    ],
+    [
+     "ing_coriander",
+     "Coriander leaves",
+     "2 tbsp, chopped"
+    ]
+   ],
+   "note": "Enough for 2 to 3 people.\n“Three tomatoes? THREE?!”\nKids: cook with an adult.",
+   "ns": 38,
+   "nx": 320,
+   "ny": 1220
+  },
+  {
+   "band": "pose_aaya_spice_box",
+   "bw": 760,
+   "tw": 238,
+   "th": 200,
+   "headline": "AAYA’S *SPICE BOX*",
+   "size": 92,
+   "tiles": [
+    [
+     "spice_mustard_seeds",
+     "Mustard seeds",
+     "½ tsp",
+     "kadugu"
+    ],
+    [
+     "spice_chana_dal",
+     "Chana dal",
+     "1 tsp",
+     "kadalai paruppu"
+    ],
+    [
+     "spice_urad_dal",
+     "Urad dal",
+     "1 tsp",
+     "ulutham paruppu"
+    ],
+    [
+     "spice_fennel",
+     "Fennel",
+     "½ tsp",
+     "sombu"
+    ],
+    [
+     "ing_turmeric",
+     "Turmeric",
+     "¼ tsp",
+     "manjal thool"
+    ],
+    [
+     "spice_chilli_powder",
+     "Chilli powder",
+     "2 tsp",
+     "milagai thool"
+    ],
+    [
+     "spice_coriander_powder",
+     "Coriander powder",
+     "1 tsp",
+     "malli thool"
+    ],
+    [
+     "ing_curry_leaves_1",
+     "Curry leaves",
+     "1 sprig",
+     "karuveppilai"
+    ]
+   ],
+   "note": "No garam masala.\nNo ginger-garlic paste.\nAaya’s rule.",
+   "ns": 41,
+   "nx": 290,
+   "ny": 1195
+  },
+  {
+   "image": "scene_tomato_step01_wash_rice",
+   "headline": "STEP 1: *WASH THE RICE*",
+   "size": 84,
+   "chips": [
+    "Off"
+   ],
+   "note": "Put 1 cup rice in a big bowl.\nWash it in water, 3 times. Drain the water.\nThis is my job. I am the rice washer.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "scene_tomato_step02_boil_rice",
+   "headline": "STEP 2: *BOIL THE RICE*",
+   "size": 84,
+   "chips": [
+    "Medium",
+    "10–12 MIN"
+   ],
+   "note": "Small pot: boil 5 cups water. Now put in the rice\nand ½ tsp salt. Stir sometimes.\nPress a grain: soft, not mushy? Flame off.",
+   "ns": 40,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 26
+  },
+  {
+   "image": "scene_tomato_step03_drain_rice",
+   "headline": "STEP 3: *TILT + DRAIN*",
+   "size": 88,
+   "chips": [
+    "Off",
+    "10 MIN"
+   ],
+   "note": "Lid with holes on. An adult tilts the pot over another\npot and puts a small tumbler under it.\nThe water runs out. The rice stays in.",
+   "ns": 39,
+   "ny": 1251,
+   "cy": 1122,
+   "nr": -0.6,
+   "drop": 30
+  },
+  {
+   "image": "scene_tomato_step04_cool_rice",
+   "headline": "STEP 4: *COOL THE RICE*",
+   "size": 84,
+   "chips": [
+    "Off",
+    "10 MIN"
+   ],
+   "note": "Spread the rice on a wide plate.\nPut 1 tsp gingelly oil on it. Wait 10 minutes.\nHot rice turns mushy. Cool rice does not.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "scene_tomato_step05_chop",
+   "headline": "STEP 5: *CHOP, CHOP!*",
+   "size": 92,
+   "chips": [
+    "Off"
+   ],
+   "note": "An adult chops 3 tomatoes\nand 2 medium onions into small pieces.\nMy job: sit far from the knife. And complain.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "scene_tomato_step06_mustard",
+   "headline": "STEP 6: *MUSTARD POPS*",
+   "size": 84,
+   "chips": [
+    "Medium",
+    "2 MIN"
+   ],
+   "note": "Kadai: 3 tbsp gingelly oil. Hot? Put in ½ tsp mustard.\nIt pops! Now 1 tsp chana dal, 1 tsp urad dal\nand ½ tsp fennel. Stir till the dals are golden.",
+   "ns": 39,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -120
+  },
+  {
+   "image": "scene_tomato_step07_curry_leaves",
+   "headline": "STEP 7: *SMELLS GOOD!*",
+   "size": 86,
+   "chips": [
+    "Low",
+    "1 MIN"
+   ],
+   "note": "Put in 1 sprig curry leaves, 5 crushed garlic\ncloves and 1 slit green chilli. Stir.\nStand back, it crackles!",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -35
+  },
+  {
+   "image": "scene_tomato_step08_onion",
+   "headline": "STEP 8: *ONION IN*",
+   "size": 98,
+   "chips": [
+    "Medium",
+    "5 MIN"
+   ],
+   "note": "Put in the chopped onions.\nKeep stirring.\nReady when they are soft and light golden.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -35
+  },
+  {
+   "image": "scene_tomato_step09_tomatoes_in",
+   "headline": "STEP 9: *TOMATOES IN*",
+   "size": 90,
+   "chips": [
+    "Medium",
+    "1 MIN"
+   ],
+   "note": "All the tomatoes, 1 tsp salt, ¼ tsp turmeric,\n2 tsp chilli powder, 1 tsp coriander powder. Mix.\n“Aaya! That is a LOT of tomatoes!”",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -80
+  },
+  {
+   "image": "scene_tomato_step10_lid_on",
+   "headline": "STEP 10: *LID ON*",
+   "size": 104,
+   "chips": [
+    "Low",
+    "8 MIN"
+   ],
+   "note": "Cover the kadai with a lid. Low flame.\nAfter 4 minutes, open it and stir once.\nReady when the tomatoes are very soft.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "scene_tomato_step11_mash",
+   "headline": "STEP 11: *MASH IT*",
+   "size": 104,
+   "chips": [
+    "Medium",
+    "5 MIN"
+   ],
+   "note": "No lid now. Mash and stir till it is thick\nand oil comes out at the sides.\n“Where did the tomatoes go?” “What tomatoes?”",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -95
+  },
+  {
+   "image": "scene_tomato_step12_rice_in",
+   "headline": "STEP 12: *RICE IN*",
+   "size": 104,
+   "chips": [
+    "Low",
+    "2 MIN"
+   ],
+   "note": "Put in the cool rice, little by little.\nTurn it gently from the bottom. Do not press.\nReady when no white rice is left.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 62
+  },
+  {
+   "image": "scene_tomato_step13_ghee_coriander",
+   "headline": "STEP 13: *GHEE + GREEN*",
+   "size": 86,
+   "chips": [
+    "Off",
+    "5 MIN"
+   ],
+   "note": "Flame off. Put in 1 tsp ghee and 2 tbsp chopped\ncoriander leaves. Mix once. Taste the salt.\nCover it. Wait 5 minutes. The hardest part!",
+   "ns": 40,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -95
+  },
+  {
+   "band": "pose_aaya_kid_pointing",
+   "bw": 850,
+   "th": 270,
+   "headline": "*GOES WELL WITH*",
+   "size": 94,
+   "tiles": [
+    [
+     "side_potato_fry",
+     "Potato fry"
+    ],
+    [
+     "side_vadagam",
+     "Vadagam"
+    ],
+    [
+     "side_appalam",
+     "Appalam"
+    ],
+    [
+     "side_onion_raita",
+     "Onion raita"
+    ],
+    [
+     "side_boiled_eggs",
+     "Boiled egg"
+    ],
+    [
+     "side_potato_chips",
+     "Potato chips"
+    ]
+   ],
+   "note": "I always pick potato fry.\nWhat did your Aaya make?",
+   "ns": 43,
+   "nx": 310,
+   "ny": 1165
+  },
+  {
+   "band": "pose_aaya_kid_clock",
+   "bw": 640,
+   "headline": "*FLAME + TIME*",
+   "size": 96,
+   "save": true,
+   "chart": [
+    [
+     "STEP",
+     "DO THIS",
+     "FLAME",
+     "TIME"
+    ],
+    [
+     "1",
+     "Wash the rice",
+     "Off",
+     "–"
+    ],
+    [
+     "2",
+     "Boil the rice",
+     "Medium",
+     "10–12 min"
+    ],
+    [
+     "3",
+     "Tilt the pot and drain",
+     "Off",
+     "10 min"
+    ],
+    [
+     "4",
+     "Spread and cool",
+     "Off",
+     "10 min"
+    ],
+    [
+     "5",
+     "Chop tomatoes and onions",
+     "Off",
+     "–"
+    ],
+    [
+     "6",
+     "Oil, mustard, dals, fennel",
+     "Medium",
+     "2 min"
+    ],
+    [
+     "7",
+     "Curry leaves, garlic, chilli",
+     "Low",
+     "1 min"
+    ],
+    [
+     "8",
+     "Onions",
+     "Medium",
+     "5 min"
+    ],
+    [
+     "9",
+     "Tomatoes, salt, powders",
+     "Medium",
+     "1 min"
+    ],
+    [
+     "10",
+     "Lid on",
+     "Low",
+     "8 min"
+    ],
+    [
+     "11",
+     "Mash till oil comes out",
+     "Medium",
+     "5 min"
+    ],
+    [
+     "12",
+     "Rice in, mix gently",
+     "Low",
+     "2 min"
+    ],
+    [
+     "13",
+     "Ghee, coriander, cover",
+     "Off",
+     "5 min"
+    ]
+   ]
+  },
+  {
+   "image": "scene_tomato_ending",
+   "headline": "“AAYA, *ONE MORE!*”",
+   "size": 92,
+   "note": "I ate all three tomatoes.\nWho won? Aaya. Always Aaya.",
+   "ns": 46,
+   "ny": 1262
+  }
+ ]
+}
