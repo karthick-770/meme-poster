@@ -1,8 +1,8 @@
 // node auto/build_slides.js auto/posts/NAME/post.json media/NAME : puts headline, tags and notes on the text-free pictures (1080x1350 JPEG)
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
 const [,,cfg,out]=process.argv,post=JSON.parse(fs.readFileSync(cfg)),dir=path.dirname(path.resolve(cfg));
-const AS=path.join(__dirname,'assets'),LIB=JSON.parse(fs.readFileSync(path.join(AS,'assets.json')));
-const pic=n=>LIB[n]?path.join(AS,LIB[n].file):path.join(dir,n); // a name from auto/assets/assets.json, or a file next to post.json
+const LIBS=[path.join(__dirname,'assets'),path.join(__dirname,'../drafts/assets')].filter(d=>fs.existsSync(path.join(d,'assets.json'))).map(d=>[d,JSON.parse(fs.readFileSync(path.join(d,'assets.json')))]);
+const pic=n=>{const l=LIBS.find(l=>l[1][n]);return l?path.join(l[0],l[1][n].file):path.join(dir,n)}; // a name from auto/assets (public) or drafts/assets (private people, never committed), or a file next to post.json
 const F=process.env.FONTS||path.join(__dirname,"fonts");
 const b64=f=>fs.readFileSync(f).toString('base64');
 const font=(n,p,w)=>`@font-face{font-family:${n};font-weight:${w};src:url(data:font/woff2;base64,${b64(path.join(F,p))})}`;
