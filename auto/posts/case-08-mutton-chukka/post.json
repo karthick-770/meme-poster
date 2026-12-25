@@ -1,0 +1,457 @@
+{
+ "slug": "case-08-mutton-chukka",
+ "title": "Mutton chukka: where is the mutton chukka?",
+ "theme": "part 2 of the ghee rice story: she asks for more, he cooks, she shares one piece",
+ "characters": [
+  "char_kavin",
+  "char_nila"
+ ],
+ "bright": 1.08,
+ "sources": [
+  "https://www.tamilnadutourism.tn.gov.in/food/mutton-chukka",
+  "https://www.essenceoflife-food.com/2021/05/madurai-mutton-chukka-varuval.html"
+ ],
+ "slides": [
+  {
+   "image": "scene_chukka_cover",
+   "headline": "“WHERE IS THE\n*MUTTON CHUKKA?”*",
+   "size": 98,
+   "note": "He made her ghee rice. She ate it all.\nThen she asked this.",
+   "ns": 46,
+   "ny": 1245
+  },
+  {
+   "image": "scene_chukka_promise",
+   "headline": "PINKY *PROMISE!*",
+   "size": 104,
+   "note": "“Tomorrow,” he said. He can never say no to her.\nSo today: Madurai style mutton chukka.",
+   "ns": 42,
+   "ny": 1245,
+   "drop": -60
+  },
+  {
+   "band": "pose_kavin_basket",
+   "bw": 800,
+   "headline": "*FOR THE COOKER*",
+   "size": 94,
+   "tiles": [
+    [
+     "ing_mutton",
+     "Mutton",
+     "500 g, small pieces"
+    ],
+    [
+     "ing_ginger_garlic_paste",
+     "Ginger-garlic paste",
+     "2 tsp"
+    ],
+    [
+     "ing_turmeric",
+     "Turmeric",
+     "¼ tsp"
+    ],
+    [
+     "ing_salt",
+     "Salt",
+     "1 tsp"
+    ],
+    [
+     "ing_coconut_oil",
+     "Cooking oil",
+     "1 tsp"
+    ],
+    [
+     "ing_water",
+     "Water",
+     "1 cup (250 ml)"
+    ]
+   ],
+   "note": "Enough for 3 to 4 people.\nKeep everything ready first.\nThen light the stove.",
+   "ns": 41,
+   "nx": 370,
+   "ny": 1165
+  },
+  {
+   "band": "pose_kavin_red_chilli",
+   "bw": 500,
+   "tw": 238,
+   "th": 200,
+   "headline": "*ROAST + GRIND*",
+   "size": 100,
+   "tiles": [
+    [
+     "spice_coriander_seeds",
+     "Coriander seeds",
+     "1 tbsp",
+     "malli"
+    ],
+    [
+     "spice_black_pepper",
+     "Black pepper",
+     "2 tsp",
+     "milagu"
+    ],
+    [
+     "spice_cumin",
+     "Cumin",
+     "1 tsp",
+     "seeragam"
+    ],
+    [
+     "spice_dry_red_chillies_4",
+     "Dry red chillies",
+     "4",
+     "kaanja milagai"
+    ],
+    [
+     "spice_cloves_3",
+     "Cloves",
+     "3",
+     "kirambu"
+    ],
+    [
+     "spice_cinnamon",
+     "Cinnamon",
+     "1 inch",
+     "pattai"
+    ],
+    [
+     "ing_curry_leaves_1",
+     "Curry leaves",
+     "1 sprig",
+     "karuveppilai"
+    ]
+   ],
+   "note": "Put all 7 on one plate.\nThis is the chukka masala.",
+   "ns": 41,
+   "nx": 350,
+   "ny": 1195
+  },
+  {
+   "band": "pose_kavin_onion",
+   "bw": 800,
+   "headline": "*FOR THE PAN*",
+   "size": 104,
+   "tiles": [
+    [
+     "ing_small_onions",
+     "Small onions",
+     "20, peeled"
+    ],
+    [
+     "ing_curry_leaves_1",
+     "Curry leaves",
+     "1 sprig"
+    ],
+    [
+     "spice_fennel",
+     "Fennel (sombu)",
+     "½ tsp"
+    ],
+    [
+     "ing_gingelly_oil",
+     "Gingelly oil",
+     "2 tbsp"
+    ],
+    [
+     "ing_coriander",
+     "Coriander, chopped",
+     "2 tbsp"
+    ]
+   ],
+   "note": "Curry leaves: 2 sprigs in all.\n1 to roast, 1 for the pan.\nKids: cook with an adult.",
+   "ns": 41,
+   "nx": 370,
+   "ny": 1165
+  },
+  {
+   "image": "scene_chukka_step01_wash_mutton",
+   "headline": "STEP 1: *WASH MUTTON*",
+   "size": 92,
+   "chips": [
+    "Off"
+   ],
+   "note": "Wash 500 g mutton in water, 3 times.\nDrain all the water.\nBig pieces? An adult cuts them small.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 55
+  },
+  {
+   "image": "scene_chukka_step02_roast_spices",
+   "headline": "STEP 2: *ROAST SPICES*",
+   "size": 90,
+   "chips": [
+    "Low",
+    "3 MIN"
+   ],
+   "note": "Dry kadai, no oil. Put in all the spices\n+ 1 sprig curry leaves. Keep stirring.\nReady when it smells good. Do not burn it!",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -40
+  },
+  {
+   "image": "scene_chukka_step03_grind",
+   "headline": "STEP 3: *GRIND IT*",
+   "size": 104,
+   "chips": [
+    "Off",
+    "5 MIN"
+   ],
+   "note": "Let the spices cool for 5 minutes.\nGrind them coarse, like sand. No water.\nThis is your chukka masala.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 35
+  },
+  {
+   "image": "scene_chukka_step04_mix_mutton",
+   "headline": "STEP 4: *MIX IT*",
+   "size": 108,
+   "chips": [
+    "Off"
+   ],
+   "note": "Cooker: mutton + all the masala + 1 tsp salt\n+ 2 tsp ginger-garlic paste + ¼ tsp turmeric\n+ 1 tsp oil. Mix till every piece is brown.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -90
+  },
+  {
+   "image": "scene_chukka_step05_water_lid",
+   "headline": "STEP 5: *WATER + LID*",
+   "size": 92,
+   "chips": [
+    "Medium",
+    "1 WHISTLE"
+   ],
+   "note": "Pour in 1 cup water. Stir once.\nClose the lid. Put the whistle on top.\nWait for 1 whistle.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -60
+  },
+  {
+   "image": "scene_chukka_step06_low_flame",
+   "headline": "STEP 6: *FLAME LOW*",
+   "size": 96,
+   "chips": [
+    "Low",
+    "8 MIN"
+   ],
+   "note": "After the first whistle, turn the flame low.\nCook 8 more minutes.\nThen switch the flame off.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -105
+  },
+  {
+   "image": "scene_chukka_step07_check_soft",
+   "headline": "STEP 7: *IS IT SOFT?*",
+   "size": 94,
+   "chips": [
+    "Off",
+    "10 MIN"
+   ],
+   "note": "Wait 10 minutes. Steam gone? An adult opens it.\nPress a piece: it must break easily.\nStill hard? Lid on, 3 more whistles.",
+   "ns": 40,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": 45
+  },
+  {
+   "image": "scene_chukka_step08_fennel",
+   "headline": "STEP 8: *FENNEL IN*",
+   "size": 96,
+   "chips": [
+    "Medium",
+    "30 SEC"
+   ],
+   "note": "Kadai: 2 tbsp gingelly oil. When it is hot,\nput in ½ tsp fennel + 1 sprig curry leaves.\nStand back, it crackles!",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -20
+  },
+  {
+   "image": "scene_chukka_step09_small_onions",
+   "headline": "STEP 9: *SMALL ONIONS*",
+   "size": 88,
+   "chips": [
+    "Medium",
+    "5 MIN"
+   ],
+   "note": "Put in 20 peeled small onions.\nKeep stirring.\nReady when they are golden.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -80
+  },
+  {
+   "image": "scene_chukka_step10_fry_dry",
+   "headline": "STEP 10: *FRY TILL DRY*",
+   "size": 84,
+   "chips": [
+    "Medium",
+    "10–12 MIN"
+   ],
+   "note": "Put in the mutton with all its gravy.\nStir and scrape the bottom every minute.\nReady when it is dark brown and dry.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -40
+  },
+  {
+   "image": "scene_chukka_step11_coriander",
+   "headline": "STEP 11: *CORIANDER*",
+   "size": 92,
+   "chips": [
+    "Off"
+   ],
+   "note": "Flame off. Taste the salt.\nSprinkle 2 tbsp chopped coriander on top.\nServe it hot.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6,
+   "drop": -30
+  },
+  {
+   "band": "pose_kavin_nila_pointing",
+   "bw": 850,
+   "th": 270,
+   "headline": "*GOES WELL WITH*",
+   "size": 94,
+   "tiles": [
+    [
+     "side_ghee_rice",
+     "Ghee rice"
+    ],
+    [
+     "side_parotta",
+     "Parotta"
+    ],
+    [
+     "side_dosai",
+     "Dosai"
+    ],
+    [
+     "side_rasam_rice",
+     "Rasam rice"
+    ],
+    [
+     "side_curd_rice",
+     "Curd rice"
+    ],
+    [
+     "side_chapati",
+     "Chapati"
+    ]
+   ],
+   "note": "She picks his ghee rice.\nWhat is your pick?",
+   "ns": 43,
+   "nx": 290,
+   "ny": 1165
+  },
+  {
+   "band": "pose_kavin_clock",
+   "bw": 690,
+   "headline": "*FLAME + TIME*",
+   "size": 96,
+   "save": true,
+   "chart": [
+    [
+     "STEP",
+     "DO THIS",
+     "FLAME",
+     "TIME"
+    ],
+    [
+     "1",
+     "Wash the mutton",
+     "Off",
+     "–"
+    ],
+    [
+     "2",
+     "Roast the spices",
+     "Low",
+     "3 min"
+    ],
+    [
+     "3",
+     "Cool and grind",
+     "Off",
+     "5 min"
+    ],
+    [
+     "4",
+     "Mix in the cooker",
+     "Off",
+     "–"
+    ],
+    [
+     "5",
+     "Water + lid",
+     "Medium",
+     "1 whistle"
+    ],
+    [
+     "6",
+     "Turn the flame low",
+     "Low",
+     "8 min"
+    ],
+    [
+     "7",
+     "Wait, then check",
+     "Off",
+     "10 min"
+    ],
+    [
+     "8",
+     "Oil, fennel, leaves",
+     "Medium",
+     "30 sec"
+    ],
+    [
+     "9",
+     "Small onions",
+     "Medium",
+     "5 min"
+    ],
+    [
+     "10",
+     "Fry till dry",
+     "Medium",
+     "10–12 min"
+    ],
+    [
+     "11",
+     "Coriander on top",
+     "Off",
+     "–"
+    ]
+   ]
+  },
+  {
+   "image": "scene_chukka_ending",
+   "headline": "SHE SHARED *ONE PIECE*",
+   "size": 80,
+   "note": "She never shares her mutton. Never.\nIs he still just a friend?",
+   "ns": 46,
+   "ny": 1248,
+   "drop": 40
+  }
+ ]
+}

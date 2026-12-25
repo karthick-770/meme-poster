@@ -362,5 +362,141 @@
  "scene_pulao_step07_mint_coriander": {
   "file": "scene/scene_pulao_step07_mint_coriander.jpg",
   "label": "Mint and coriander go in"
+ },
+ "ing_mutton": {
+  "file": "ing/ing_mutton.jpg",
+  "label": "Mutton, small pieces"
+ },
+ "ing_turmeric": {
+  "file": "ing/ing_turmeric.jpg",
+  "label": "Turmeric (manjal)"
+ },
+ "ing_gingelly_oil": {
+  "file": "ing/ing_gingelly_oil.jpg",
+  "label": "Gingelly oil (nallennai)"
+ },
+ "ing_small_onions": {
+  "file": "ing/ing_small_onions.jpg",
+  "label": "Small onions (chinna vengayam)"
+ },
+ "ing_curry_leaves": {
+  "file": "ing/ing_curry_leaves.jpg",
+  "label": "Curry leaves, 2 sprigs"
+ },
+ "spice_fennel": {
+  "file": "spice/spice_fennel.jpg",
+  "label": "Fennel (sombu)"
+ },
+ "spice_dry_red_chillies_4": {
+  "file": "spice/spice_dry_red_chillies_4.jpg",
+  "label": "4 dry red chillies"
+ },
+ "spice_coriander_seeds": {
+  "file": "spice/spice_coriander_seeds.jpg",
+  "label": "Coriander seeds (malli)"
+ },
+ "spice_black_pepper": {
+  "file": "spice/spice_black_pepper.jpg",
+  "label": "Black pepper (milagu)"
+ },
+ "spice_cumin": {
+  "file": "spice/spice_cumin.jpg",
+  "label": "Cumin (seeragam)"
+ },
+ "spice_cloves_3": {
+  "file": "spice/spice_cloves_3.jpg",
+  "label": "3 cloves (kirambu)"
+ },
+ "side_ghee_rice": {
+  "file": "side/side_ghee_rice.jpg",
+  "label": "Ghee rice"
+ },
+ "side_parotta": {
+  "file": "side/side_parotta.jpg",
+  "label": "Parotta"
+ },
+ "side_dosai": {
+  "file": "side/side_dosai.jpg",
+  "label": "Dosai"
+ },
+ "side_rasam_rice": {
+  "file": "side/side_rasam_rice.jpg",
+  "label": "Rasam rice"
+ },
+ "side_curd_rice": {
+  "file": "side/side_curd_rice.jpg",
+  "label": "Curd rice"
+ },
+ "side_chapati": {
+  "file": "side/side_chapati.jpg",
+  "label": "Chapati"
+ },
+ "set_kitchen_kadai": {
+  "file": "set/set_kitchen_kadai.jpg",
+  "label": "Empty kitchen with iron kadai"
+ },
+ "pose_kavin_red_chilli": {
+  "file": "pose/pose_kavin_red_chilli.jpg",
+  "label": "Kavin hugs a red chilli"
+ },
+ "scene_chukka_cover": {
+  "file": "scene/scene_chukka_cover.jpg",
+  "label": "Where is the mutton chukka?"
+ },
+ "scene_chukka_promise": {
+  "file": "scene/scene_chukka_promise.jpg",
+  "label": "Pinky promise"
+ },
+ "scene_chukka_step01_wash_mutton": {
+  "file": "scene/scene_chukka_step01_wash_mutton.jpg",
+  "label": "Washing mutton"
+ },
+ "scene_chukka_step02_roast_spices": {
+  "file": "scene/scene_chukka_step02_roast_spices.jpg",
+  "label": "Dry roasting the spices"
+ },
+ "scene_chukka_step03_grind": {
+  "file": "scene/scene_chukka_step03_grind.jpg",
+  "label": "Coarse masala in the mixie"
+ },
+ "scene_chukka_step04_mix_mutton": {
+  "file": "scene/scene_chukka_step04_mix_mutton.jpg",
+  "label": "Mutton and masala"
+ },
+ "scene_chukka_step05_water_lid": {
+  "file": "scene/scene_chukka_step05_water_lid.jpg",
+  "label": "One cup of water"
+ },
+ "scene_chukka_step06_low_flame": {
+  "file": "scene/scene_chukka_step06_low_flame.jpg",
+  "label": "Turning the flame low"
+ },
+ "scene_chukka_step07_check_soft": {
+  "file": "scene/scene_chukka_step07_check_soft.jpg",
+  "label": "Is the mutton soft?"
+ },
+ "scene_chukka_step08_fennel": {
+  "file": "scene/scene_chukka_step08_fennel.jpg",
+  "label": "Fennel and curry leaves"
+ },
+ "scene_chukka_step09_small_onions": {
+  "file": "scene/scene_chukka_step09_small_onions.jpg",
+  "label": "Small onions"
+ },
+ "scene_chukka_step10_fry_dry": {
+  "file": "scene/scene_chukka_step10_fry_dry.jpg",
+  "label": "Frying till dry"
+ },
+ "scene_chukka_step11_coriander": {
+  "file": "scene/scene_chukka_step11_coriander.jpg",
+  "label": "Coriander on top"
+ },
+ "scene_chukka_ending": {
+  "file": "scene/scene_chukka_ending.jpg",
+  "label": "She shares one piece"
+ },
+ "ing_curry_leaves_1": {
+  "file": "ing/ing_curry_leaves_1.jpg",
+  "label": "Curry leaves, 1 sprig"
  }
 }
