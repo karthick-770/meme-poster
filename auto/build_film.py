@@ -1,14 +1,15 @@
 """Stop-motion reel (1080x1920, 30 fps) from several drawn poses of each scene. No slides, no banners.
 python3 auto/build_film.py DIR prep              line the poses up, lock the background, make in-between frames (needs opencv + RIFE, see DAILY.md)
 python3 auto/build_film.py DIR frames [i n]      draw every frame (part i of n) into DIR/frames;   AT=1.2,8 draws only those seconds into DIR/test
-DIR/film.json: {poses: folder with SCENE_KEY.png, base: folder and prefix of SCENE.jpg (pose 0), shots: [{scene, sec, keys: "0 a b a", hold, tr, cam: [x,y,zoom, x,y,zoom], cap, top, steam: [x,y,power,width], food: [x,y,rx,ry], stream: [x0,y0,x1,y1], jet: [x0,y0,x1,y1], clear: pose without steam, mid: smoothing steps}]}"""
-import cv2, json, os, subprocess, sys, tempfile, numpy as np
+Every movement runs one way: a pose is on screen once and never comes back (the builder refuses repeats). Each video frame is its own picture.
+DIR/film.json: {poses: folder with SCENE_KEY.png, base: folder and prefix of SCENE.jpg (pose 0), shots: [{scene, sec, keys: "0 0a a ab b:2 c" (":2" = twice as slow to the next pose, "b=2" = rests there first), cam: [x,y,zoom, x,y,zoom], cap, top, steam: [x,y,power,width], food: [x,y,rx,ry], stream: [x0,y0,x1,y1], jet: [x0,y0,x1,y1], clear: pose without steam, puff: [seconds of each whistle]}]}"""
+import cv2, json, os, shutil, subprocess, sys, tempfile, numpy as np
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 D = sys.argv[1].rstrip('/'); F = json.load(open(D + '/film.json')); C = D + '/cache'; os.makedirs(C, exist_ok=True)
-RIFE = os.environ.get('RIFE', '/opt/rife'); FPS = 30; W, H, PH, TOP = 1080, 1920, 1350, 180; mid_ = lambda s: s.get('mid', 4)
+RIFE = os.environ.get('RIFE', '/opt/rife'); FPS = 30; W, H, PH, TOP = 1080, 1920, 1350, 180
 base = lambda s: cv2.resize(cv2.imread(F['base'] + s + '.jpg'), (W, PH), interpolation=cv2.INTER_AREA)
-pf = lambda s, k: f'{C}/{s}_{k}.png'; mf = lambda s, a, b, q, M: f'{C}/{s}_{a}-{b}_{q}of{M}.jpg'
+pf = lambda s, k: f'{C}/{s}_{k}.png'
 
 def align(b, f):
     g = lambda x: cv2.cvtColor(x, cv2.COLOR_BGR2GRAY); o = cv2.SIFT_create(4000); k1, d1 = o.detectAndCompute(g(b), None); k2, d2 = o.detectAndCompute(g(f), None)
@@ -35,27 +36,38 @@ def one(sk):  # poses with several letters lie between two others: nothing may m
         for q in cv2.findContours(u, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)[0]: cv2.fillConvexPoly(near, cv2.convexHull(q), 1)  # the whole sweep of an arm or a spoon
         near = cv2.dilate(near, K_(25))
     w, n = align(b, cv2.resize(cv2.imread(f"{F['poses']}/{s}_{k}.png"), (W, PH), interpolation=cv2.INTER_AREA)); w, m = lock(b, w, near, F.get('free', {}).get(s)); cv2.imwrite(f'{C}/{s}_{k}.mask.png', m); save(w); return s, k, n, round(float(m.mean()), 3)
-def mids(j):
-    s, a, b, M = j; A, B = cv2.imread(pf(s, a)), cv2.imread(pf(s, b))
-    for q in range(1, M):
-        if os.path.exists(mf(s, a, b, q, M)) and os.path.getmtime(mf(s, a, b, q, M)) > max(os.path.getmtime(pf(s, a)), os.path.getmtime(pf(s, b))): continue
-        with tempfile.TemporaryDirectory() as t:  # sides padded to a multiple of 64: the program skews other widths on the processor
-            for n, i in (('a', A), ('b', B)): cv2.imwrite(f'{t}/{n}.png', cv2.copyMakeBorder(i, 0, 1408 - PH, 0, 1088 - W, cv2.BORDER_REPLICATE))
-            subprocess.run([RIFE + '/rife-ncnn-vulkan', '-g', '-1', '-j', '1:2:1', '-m', RIFE + '/rife-v4.6', '-s', str(q / M), '-0', t + '/a.png', '-1', t + '/b.png', '-o', t + '/o.png'], capture_output=True, cwd=RIFE)
-            cv2.imwrite(mf(s, a, b, q, M), cv2.imread(t + '/o.png')[:PH, :W], [1, 96])
-def pairs(): return sorted({(s['scene'], *sorted(p), mid_(s)) for s in F['shots'] for k in [s['keys'].split()] for p in zip(k, k[1:]) if p[0] != p[1]})
-
-def pick(s, t):  # which pose, or which frame between two poses, is on screen t seconds into the shot
-    K = s['keys'].split(); hold = s.get('hold', .1); tr = s.get('tr', .24); hs = hold if isinstance(hold, list) else [hold] * len(K)
-    if len(K) > 1: t *= (sum(hs[:-1]) + tr * (len(K) - 1) + .12) / s['sec']  # the movement always fills the whole shot
-    for i, k in enumerate(K):
-        if t < hs[i] or i == len(K) - 1: return pf(s['scene'], k)
-        t -= hs[i]
-        if t < tr:
-            M = mid_(s); q = int(t / tr * M); n = K[i + 1]
-            if q == 0 or n == k: return pf(s['scene'], k)
-            return mf(s['scene'], k, n, q, M) if k < n else mf(s['scene'], n, k, M - q, M)
-        t -= tr
+def way(s):  # poses of a shot; the points (second, pose number) of its way; the steps between two poses, enough for a new picture in every video frame
+    k, T, P, t = [], [], [], 0.
+    for x in s['keys'].split():
+        x, _, slow = x.partition(':'); x, _, stay = x.partition('='); T.append(t); P.append(len(k)); k.append(x)
+        if stay: t += float(stay); T.append(t); P.append(len(k) - 1)
+        t += float(slow or 1); end = float(slow or 1)
+    t -= end; T = np.array(T) * (s['sec'] / t if t else 1); d = {m: b - a for a, b, m, n in zip(T, T[1:], P, P[1:]) if n != m}
+    return tuple(k), T, np.array(P), [int(np.ceil(FPS * d[i] + .01)) for i in range(len(k) - 1)]
+def smooth(s):  # all pictures between the poses of one shot; only the part of the scene that moves goes through RIFE, the rest is locked anyway
+    k, T, P, M = way(s); o = f"{C}/flow_{s['scene']}_{k[0]}"; sign = json.dumps([k, M, [os.path.getmtime(pf(s['scene'], x)) for x in k]])
+    if os.path.exists(o + '/sign') and open(o + '/sign').read() == sign: return s['scene'], 'ready'
+    shutil.rmtree(o, ignore_errors=True); os.makedirs(o); I = [cv2.imread(pf(s['scene'], x)) for x in k]
+    m = np.maximum.reduce([np.abs(i.astype(np.int16) - I[0]).max(2) for i in I]) > 2; ys, xs = np.where(m); x0, y0 = max(0, xs.min() - 24), max(0, ys.min() - 24)
+    w, h = [-(-v // 64) * 64 for v in (min(W, xs.max() + 25) - x0, min(PH, ys.max() + 25) - y0)]  # sides must be a multiple of 64: the program skews other widths on the processor
+    J = [cv2.copyMakeBorder(i, 0, 64, 0, 64, cv2.BORDER_REPLICATE)[y0:y0 + h, x0:x0 + w] for i in I]; h, w = J[0].shape[:2]; J = [cv2.copyMakeBorder(i, 0, -h % 64, 0, -w % 64, cv2.BORDER_REPLICATE) for i in J]
+    def keep(n, q, g): f = I[n].copy(); y, x = min(PH - y0, h), min(W - x0, w); f[y0:y0 + y, x0:x0 + x] = g[:y, :x]; cv2.imwrite(f'{o}/{n:03d}_{q:03d}.jpg', f, [1, 95])
+    keep(len(k) - 1, 0, J[-1]); a = 0
+    while a < len(M):  # neighbours with the same number of steps go in one run
+        b = a
+        while b < len(M) and M[b] == M[a]: b += 1
+        with tempfile.TemporaryDirectory() as t:
+            os.makedirs(t + '/i'); os.makedirs(t + '/o')
+            for n in range(a, b + 1): cv2.imwrite(f'{t}/i/{n:04d}.png', J[n])
+            subprocess.run([RIFE + '/rife-ncnn-vulkan', '-g', '-1', '-j', '1:1:1', '-m', RIFE + '/rife-v4.6', '-n', str((b - a + 1) * M[a]), '-i', t + '/i', '-o', t + '/o', '-f', '%08d.png'], capture_output=True, cwd=RIFE)
+            got = sorted(os.listdir(t + '/o')); assert len(got) == (b - a + 1) * M[a], (s['scene'], len(got))
+            for n, g in enumerate(got[:(b - a) * M[a]]): keep(a + n // M[a], n % M[a], cv2.imread(f'{t}/o/{g}'))
+        a = b
+    open(o + '/sign', 'w').write(sign); return s['scene'], len(k), 'poses', sum(M), 'pictures', f'{w}x{h}'
+def pick(s, t):  # the picture t seconds into the shot
+    k, T, P, M = way(s); p = float(np.interp(t, T, P)); n = int(p); q = round((p - n) * M[n]) if n < len(M) else 0
+    if n < len(M) and q == M[n]: n, q = n + 1, 0
+    return f"{C}/flow_{s['scene']}_{k[0]}/{n:03d}_{q:03d}.jpg"
 @lru_cache(10)
 def canvas(f):  # wall above and counter below the picture
     i = cv2.imread(f); c = np.zeros((H, W, 3), np.uint8); c[TOP:TOP + PH] = i; c[:TOP] = cv2.resize(i[:80], (W, TOP), interpolation=cv2.INTER_CUBIC)[::-1]; ct = cv2.imread(D + '/counter.jpg'); ct = np.vstack([ct, ct[::-1]]); y = TOP + 1240; h = H - y; a = np.clip(np.arange(h) / 112, 0, 1)[:, None, None]
@@ -90,7 +102,9 @@ def draw(T):
     if 'stream' in s: x0, y0, x1, y1 = s['stream']; ripple(c, (x0, y0 + TOP, x1, y1 + TOP), t, 11, 0, 700, N1, N1, False)
     if 'jet' in s: 
         x0, y0, x1, y1 = [v + (TOP if q % 2 else 0) for q, v in enumerate(s['jet'])]; o = c[y0:y1, x0:x1].astype(np.float32); a = cv2.GaussianBlur(np.clip((o - canvas(pf(s['scene'], s['clear']))[y0:y1, x0:x1]).mean(2) / 26, 0, 1), (0, 0), 7)[..., None]
-        ripple(c, (x0, y0, x1, y1), t, 42, 0, -640, N1, N1, False); c[y0:y1, x0:x1] = o * (1 - a) + c[y0:y1, x0:x1] * a  # steam from the whistle rushes up, the wall behind it stays still
+        ripple(c, (x0, y0, x1, y1), t, 42, 0, -640, N1, N1, False); n1 = c[y0:y1, x0:x1].astype(np.float32)
+        if 'puff' in s: g = max(np.clip((t - q) / .12, 0, 1) * np.clip(1 - (t - q - .42) / .3, 0, 1) for q in s['puff']); n1 = canvas(pf(s['scene'], s['clear']))[y0:y1, x0:x1] * (1 - g) + n1 * g  # one jet for each whistle
+        c[y0:y1, x0:x1] = o * (1 - a) + n1 * a  # steam from the whistle rushes up, the wall behind it stays still
     if s.get('fire', 1): flame(c, T)
     for x, y, p, w in st(s['steam']) if s.get('steam') else []: steam(c, x, y + TOP, p, w, T)
     a = s['cam']; e = t / s['sec']; e = ease(min(1, e / s.get('move', 1))); cx, cy, z = [a[i] + (a[i + 3] - a[i]) * e for i in range(3)]; cy += TOP
@@ -101,18 +115,21 @@ def draw(T):
     for j, (t0, t1) in enumerate(s['_cap']):
         if t0 <= t < t1: g = min(1, (t - t0) / .16) if (s['_n'] or j) else 1; put(o, f'{D}/text/{s['_n']}_{j}.png', g * min(1, max(0, (t1 - t) / .1)) if t1 < s['sec'] else g, 16 * (1 - g) ** 2)
     return np.clip(o, 0, 255).astype('uint8')
-for i, s in enumerate(F['shots']): s['_n'] = i
+seen = set()
+for i, s in enumerate(F['shots']):
+    s['_n'] = i
+    for k in way(s)[0]: assert (s['scene'], k) not in seen, f"pose {s['scene']} {k} is used twice"; seen.add((s['scene'], k))
 if os.environ.get('ONLY'): F['shots'] = [s for s in F['shots'] if any(s['scene'].startswith(o) for o in os.environ['ONLY'].split(','))]  # quick test of a few scenes
 for s in F['shots']:  # captions: [text, from second]; each stays until the next one
     b = [q[1] if len(q) > 1 else 0 for q in s.get('caps', [])] + [s['sec']]; s['_cap'] = list(zip(b, b[1:]))
 if __name__ == '__main__':
     cv2.setNumThreads(1 if sys.argv[2] == 'frames' else 0)
     if sys.argv[2] == 'prep':
-        J = {(s['scene'], c) for s in F['shots'] for k in s['keys'].split() for c in ([k, *k] if len(k) > 1 else [k])}
-        for r in map(one, sorted(J, key=lambda j: (len(j[1]), j))): print(*r)
-        if len(sys.argv) > 3: sys.exit()  # 'prep poses': only the line-up
-        P = pairs(); print(len(P), 'moves')
-        with ThreadPoolExecutor(2) as ex: list(ex.map(mids, P))
+        J = {(s['scene'], c) for s in F['shots'] for k in way(s)[0] + ((s['clear'],) if 'clear' in s else ()) for c in ([k, *k] if len(k) > 1 else [k])}
+        part = sys.argv[3] if len(sys.argv) > 3 else ''  # 'prep poses': only the line-up; 'prep smooth': only the pictures in between
+        if part != 'smooth': [print(*r) for r in map(one, sorted(J, key=lambda j: (len(j[1]), j)))]
+        if part == 'poses': sys.exit()
+        with ThreadPoolExecutor(int(os.environ.get('JOBS', 4))) as ex: [print(*r, flush=True) for r in ex.map(smooth, F['shots'])]
     else:
         N = round(sum(s['sec'] for s in F['shots']) * FPS)
         if os.environ.get('AT'):
