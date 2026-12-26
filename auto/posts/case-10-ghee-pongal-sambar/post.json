@@ -1,0 +1,562 @@
+{
+ "slug": "case-10-ghee-pongal-sambar",
+ "title": "Ghee pongal and sambar: what do you want for breakfast?",
+ "theme": "the mother asks what they want for breakfast, both sons say pongal, she makes it",
+ "bright": 1.09,
+ "sources": [
+  "https://www.youtube.com/watch?v=inaBlEj9ip4",
+  "https://www.youtube.com/watch?v=vAHXzDXHmLc",
+  "https://sharmispassions.com/?p=1022"
+ ],
+ "slides": [
+  {
+   "image": "pic/ask.jpg",
+   "headline": "“WHAT DO YOU WANT\nFOR *BREAKFAST?”*",
+   "size": 76,
+   "note": "Amma asked. My brother and I both said:",
+   "ns": 41,
+   "ny": 1293
+  },
+  {
+   "image": "pic/pongal.jpg",
+   "headline": "*“PONGAL.”*",
+   "size": 120,
+   "note": "So she made ghee pongal, with sambar.",
+   "ns": 41,
+   "ny": 1293
+  },
+  {
+   "band": "pose_me_cashew",
+   "bw": 470,
+   "tw": 238,
+   "th": 122,
+   "headline": "FOR THE *PONGAL*",
+   "size": 96,
+   "tiles": [
+    [
+     "ing_rice_ponni",
+     "Raw rice",
+     "1 cup",
+     "pacharisi"
+    ],
+    [
+     "spice_moong_dal",
+     "Moong dal",
+     "¾ cup",
+     "pasi paruppu"
+    ],
+    [
+     "ing_water",
+     "Water",
+     "5 cups",
+     "thanni"
+    ],
+    [
+     "ing_ghee",
+     "Ghee",
+     "4 tbsp",
+     "nei"
+    ],
+    [
+     "ing_cashews_12",
+     "Cashews",
+     "12",
+     "mundhiri"
+    ],
+    [
+     "spice_black_pepper",
+     "Black pepper",
+     "1 tsp",
+     "milagu"
+    ],
+    [
+     "spice_cumin",
+     "Cumin",
+     "1 tsp",
+     "seeragam"
+    ],
+    [
+     "ing_ginger_chopped",
+     "Ginger, chopped",
+     "1 tbsp",
+     "inji"
+    ],
+    [
+     "spice_asafoetida",
+     "Asafoetida",
+     "¼ tsp",
+     "perungayam"
+    ],
+    [
+     "ing_salt",
+     "Salt",
+     "1½ tsp",
+     "uppu"
+    ],
+    [
+     "ing_curry_leaves_1",
+     "Curry leaves",
+     "1 sprig",
+     "karuveppilai"
+    ]
+   ],
+   "note": "Enough for 3 to 4 people.\nKids: cook with an adult.",
+   "ns": 37,
+   "nx": 300,
+   "ny": 1230
+  },
+  {
+   "band": "pose_brother_onion",
+   "bw": 460,
+   "tw": 238,
+   "th": 122,
+   "headline": "FOR THE *SAMBAR*",
+   "size": 96,
+   "tiles": [
+    [
+     "spice_toor_dal",
+     "Toor dal",
+     "¼ cup",
+     "thuvaram paruppu"
+    ],
+    [
+     "spice_moong_dal",
+     "Moong dal",
+     "¼ cup",
+     "pasi paruppu"
+    ],
+    [
+     "ing_small_onions",
+     "Small onions",
+     "10",
+     "chinna vengayam"
+    ],
+    [
+     "ing_tomatoes_2",
+     "Tomatoes",
+     "2",
+     "thakkali"
+    ],
+    [
+     "ing_brinjals_3",
+     "Brinjals",
+     "3 small",
+     "kathirikkai"
+    ],
+    [
+     "ing_green_chillies_2",
+     "Green chillies",
+     "2",
+     "pachai milagai"
+    ],
+    [
+     "ing_tamarind",
+     "Tamarind",
+     "1 small ball",
+     "puli"
+    ],
+    [
+     "ing_water",
+     "Water",
+     "3½ cups",
+     "thanni"
+    ],
+    [
+     "ing_gingelly_oil",
+     "Gingelly oil",
+     "2 tbsp",
+     "nallennai"
+    ],
+    [
+     "ing_salt",
+     "Salt",
+     "1 tsp",
+     "uppu"
+    ],
+    [
+     "ing_coriander",
+     "Coriander leaves",
+     "2 tbsp, chopped",
+     "kothamalli"
+    ]
+   ],
+   "note": "Tamarind ball: as big as a\nsmall gooseberry.",
+   "ns": 37,
+   "nx": 300,
+   "ny": 1230
+  },
+  {
+   "band": "pose_amma_masala",
+   "bw": 600,
+   "tw": 238,
+   "th": 130,
+   "headline": "SAMBAR *MASALA*",
+   "size": 96,
+   "tiles": [
+    [
+     "spice_sambar_powder",
+     "Sambar powder",
+     "1½ tsp",
+     "sambar podi"
+    ],
+    [
+     "spice_chilli_powder",
+     "Chilli powder",
+     "½ tsp",
+     "milagai thool"
+    ],
+    [
+     "spice_coriander_powder",
+     "Coriander powder",
+     "½ tsp",
+     "malli thool"
+    ],
+    [
+     "ing_turmeric",
+     "Turmeric",
+     "¼ tsp",
+     "manjal thool"
+    ],
+    [
+     "spice_mustard_seeds",
+     "Mustard seeds",
+     "½ tsp",
+     "kadugu"
+    ],
+    [
+     "spice_urad_dal",
+     "Urad dal",
+     "½ tsp",
+     "ulutham paruppu"
+    ],
+    [
+     "spice_cumin",
+     "Cumin",
+     "½ tsp",
+     "seeragam"
+    ],
+    [
+     "spice_fenugreek",
+     "Fenugreek",
+     "¼ tsp",
+     "vendhayam"
+    ],
+    [
+     "spice_asafoetida",
+     "Asafoetida",
+     "¼ tsp",
+     "perungayam"
+    ],
+    [
+     "ing_curry_leaves_1",
+     "Curry leaves",
+     "1 sprig",
+     "karuveppilai"
+    ]
+   ],
+   "note": "We make the sambar first.\nPongal turns hard if it waits.",
+   "ns": 38,
+   "nx": 310,
+   "ny": 1230
+  },
+  {
+   "image": "pic/step01_prep.jpg",
+   "headline": "STEP 1: *SOAK + CUT*",
+   "size": 92,
+   "chips": [
+    "Off",
+    "10 MIN"
+   ],
+   "note": "Soak the tamarind in ½ cup warm water.\nPeel 10 small onions.\nAn adult cuts the tomatoes and brinjals.",
+   "ns": 40,
+   "ny": 1246,
+   "cy": 1113,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step02_dal_whistles.jpg",
+   "headline": "STEP 2: *SAMBAR DAL*",
+   "size": 88,
+   "chips": [
+    "Medium",
+    "4 WHISTLES"
+   ],
+   "note": "Cooker: toor dal, ¼ cup moong dal, 1½ cups water,\n¼ tsp turmeric. Lid on. 4 whistles. Flame off.\nSteam gone? An adult opens it. Mash the dal.",
+   "ns": 39,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step03_tempering.jpg",
+   "headline": "STEP 3: *POP, POP!*",
+   "size": 98,
+   "chips": [
+    "Medium",
+    "1 MIN"
+   ],
+   "note": "Kadai: 2 tbsp oil. Hot? Put in the mustard. It pops!\nThen urad dal, ½ tsp cumin, fenugreek,\nasafoetida and curry leaves.",
+   "ns": 40,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step04_onion_veg.jpg",
+   "headline": "STEP 4: *ONION + VEG*",
+   "size": 86,
+   "chips": [
+    "Medium",
+    "7 MIN"
+   ],
+   "note": "Small onions and slit chillies in. Stir 3 minutes.\nThen tomatoes, brinjals and 1 tsp salt.\nStir 4 minutes, till the tomatoes are soft.",
+   "ns": 40,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step05_masala_water.jpg",
+   "headline": "STEP 5: *MASALA IN*",
+   "size": 92,
+   "chips": [
+    "Medium",
+    "8 MIN"
+   ],
+   "note": "Sambar powder, chilli powder, coriander powder,\nand 1 cup water. Mix. Cover with a lid.\nReady when a brinjal piece is soft.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step06_tamarind.jpg",
+   "headline": "STEP 6: *TAMARIND IN*",
+   "size": 86,
+   "chips": [
+    "Medium",
+    "5 MIN"
+   ],
+   "note": "Squeeze the tamarind in its water.\nPour in only the water, not the skin and seeds.\nBoil 5 minutes, or it tastes raw.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step07_dal_in.jpg",
+   "headline": "STEP 7: *DAL IN*",
+   "size": 104,
+   "chips": [
+    "Low",
+    "5 MIN"
+   ],
+   "note": "Put in the mashed dal and ½ cup water. Mix.\nLow flame, 5 minutes. Coriander leaves on top.\nThe sambar is ready!",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step08_roast_moong.jpg",
+   "headline": "STEP 8: *ROAST THE DAL*",
+   "size": 82,
+   "chips": [
+    "Low",
+    "3 MIN"
+   ],
+   "note": "Now the pongal. Dry kadai, no oil.\nRoast ¾ cup moong dal. Keep stirring.\nReady when it smells good. Do not brown it.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step09_rice_cooker.jpg",
+   "headline": "STEP 9: *4 WHISTLES*",
+   "size": 92,
+   "chips": [
+    "Medium",
+    "4 WHISTLES"
+   ],
+   "note": "Wash the rice and the roasted dal together.\nCooker: rice, dal, 5 cups water, 1½ tsp salt.\nLid on. 4 whistles. Flame off. Wait 10 minutes.",
+   "ns": 40,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step10_mash.jpg",
+   "headline": "STEP 10: *MASH IT*",
+   "size": 104,
+   "chips": [
+    "Off",
+    "1 MIN"
+   ],
+   "note": "Steam all gone? An adult opens the cooker.\nMash with a ladle while it is hot.\nToo thick? Add ½ cup hot water.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step11_ghee_cashews.jpg",
+   "headline": "STEP 11: *GHEE TIME!*",
+   "size": 92,
+   "chips": [
+    "Low",
+    "2 MIN"
+   ],
+   "note": "Melt 4 tbsp ghee. Fry the cashews till golden.\nThen pepper, 1 tsp cumin, ginger, asafoetida\nand curry leaves. Stir for 30 seconds.",
+   "ns": 40,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "image": "pic/step12_pour_ghee.jpg",
+   "headline": "STEP 12: *POUR + MIX*",
+   "size": 92,
+   "chips": [
+    "Off"
+   ],
+   "note": "Pour all the ghee and cashews on the pongal.\nMix well.\nEat it hot, with the sambar.",
+   "ns": 41,
+   "ny": 1240,
+   "cy": 1103,
+   "nr": -0.6
+  },
+  {
+   "band": "pose_three_pointing",
+   "bw": 580,
+   "th": 262,
+   "headline": "*GOES WELL WITH*",
+   "size": 94,
+   "tiles": [
+    [
+     "side_medu_vadai",
+     "Medu vadai"
+    ],
+    [
+     "side_coconut_chutney",
+     "Coconut chutney"
+    ],
+    [
+     "side_gothsu",
+     "Brinjal gothsu"
+    ],
+    [
+     "side_tomato_chutney",
+     "Tomato chutney"
+    ],
+    [
+     "side_rava_kesari",
+     "Rava kesari"
+    ],
+    [
+     "side_filter_coffee",
+     "Filter coffee"
+    ]
+   ],
+   "note": "What do you eat\nwith your pongal?",
+   "ns": 43,
+   "nx": 310,
+   "ny": 1165
+  },
+  {
+   "band": "pose_brothers_clock",
+   "bw": 640,
+   "headline": "*FLAME + TIME*",
+   "size": 96,
+   "save": true,
+   "chart": [
+    [
+     "STEP",
+     "DO THIS",
+     "FLAME",
+     "TIME"
+    ],
+    [
+     "1",
+     "Soak tamarind, cut veg",
+     "Off",
+     "10 min"
+    ],
+    [
+     "2",
+     "Sambar dal in the cooker",
+     "Medium",
+     "4 whistles"
+    ],
+    [
+     "3",
+     "Oil, mustard, spices",
+     "Medium",
+     "1 min"
+    ],
+    [
+     "4",
+     "Onions, then tomato, brinjal",
+     "Medium",
+     "7 min"
+    ],
+    [
+     "5",
+     "Powders + 1 cup water",
+     "Medium",
+     "8 min"
+    ],
+    [
+     "6",
+     "Tamarind water",
+     "Medium",
+     "5 min"
+    ],
+    [
+     "7",
+     "Mashed dal, coriander",
+     "Low",
+     "5 min"
+    ],
+    [
+     "8",
+     "Roast the moong dal",
+     "Low",
+     "3 min"
+    ],
+    [
+     "9",
+     "Rice + dal in the cooker",
+     "Medium",
+     "4 whistles"
+    ],
+    [
+     "10",
+     "Mash the pongal",
+     "Off",
+     "1 min"
+    ],
+    [
+     "11",
+     "Ghee, cashews, spices",
+     "Low",
+     "2 min"
+    ],
+    [
+     "12",
+     "Pour and mix",
+     "Off",
+     "–"
+    ]
+   ]
+  },
+  {
+   "image": "pic/ready.jpg",
+   "headline": "BREAKFAST *IS READY*",
+   "size": 84,
+   "note": "What do you say when your Amma asks?",
+   "ns": 41,
+   "ny": 1293
+  }
+ ]
+}
