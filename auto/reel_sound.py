@@ -19,7 +19,8 @@ def tak(): n = int(.09 * SR); t = np.arange(n) / SR; return band(R.normal(size=n
 beat = 60 / 100; sc = [0, 2, 4, 7, 9, 12, 14, 16]; base = 293.66
 bars = [[0, 2, 3, 5, 4, 3, 2, 3], [2, 3, 4, 5, 7, 5, 4, 3], [4, 3, 2, 3, 1, 2, 0, 1], [3, 4, 5, 4, 3, 2, 1, 0]]; low = [0, 4, 9, 7]
 t = 0; b = 0
-while t < T - .4:
+TUNE = os.environ.get('TUNE', '1') != '0'  # TUNE=0: only the kitchen sounds, for music added in the Instagram app
+while TUNE and t < T - .4:
     k = b // 8; j = b % 8; v = 1.0 if j % 4 == 0 else .72
     if not (k % 4 == 3 and j in (6,)): add(pluck(base * 2 ** (sc[bars[k % 4][j]] / 12), soft=.30 * v), t, pan=.18 * (-1) ** b)
     if j in (0, 4): add(pluck(base / 2 * 2 ** ((low[k % 4] - (12 if low[k % 4] > 7 else 0)) / 12), 2.2, .34), t)
@@ -45,5 +46,5 @@ for i, s in enumerate(S):
         if h == 'stir': w = int(.32 * SR); add(band(R.normal(size=w), 1100, 5200) * np.sin(np.linspace(0, np.pi, w)) ** 1.5, t + q, .055, -.2)
         if h == 'whistle': w = int(.52 * SR); u = np.arange(w) / SR; add((band(R.normal(size=w), 1800, 7500) * .5 + np.sin(2 * np.pi * np.cumsum(1950 + 60 * np.sin(2 * np.pi * 27 * u) + 90 * np.minimum(1, u * 6)) / SR) * .3) * env(w, .06, .2), t + q, .19)
     t += r['sec']
-out = np.tanh(out / np.abs(out).max() * 1.15) * .86
+out = np.tanh(out / np.abs(out).max() * 1.15) * (.86 if TUNE else .5)
 w = wave.open(sys.argv[2], 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype('<i2').tobytes()); w.close(); print(round(T, 2), 's, rms', round(float(np.sqrt((out ** 2).mean())), 3))
