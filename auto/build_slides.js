@@ -55,5 +55,10 @@ for(let i=0;i<post.slides.length;i++){const s=post.slides[i];sd=101+i*37;let o=0
  const sv=ds.map(d=>paper(o++,...d));await pg.evaluate(v=>document.querySelectorAll('.p').forEach((e,i)=>e.insertAdjacentHTML('afterbegin',v[i])),sv);
  const bad=await pg.$$eval('.hw,.p,.save,.chips,.t,table',e=>e.map(x=>{const r=x.getBoundingClientRect();return r.left<8||r.right>1072||r.top<8||r.bottom>1346?[x.className,x.innerText,Math.round(r.left),Math.round(r.right),Math.round(r.bottom)]:0}).filter(Boolean));
  if(bad.length)console.log('EDGE',i+1,JSON.stringify(bad));
- await pg.waitForTimeout(120);await pg.screenshot({path:path.join(out,`${i+1}.jpg`),type:'jpeg',quality:94});}
+ await pg.waitForTimeout(120);await pg.screenshot({path:path.join(out,`${i+1}.jpg`),type:'jpeg',quality:94});
+ if(process.env.LAYERS){ // for auto/build_reel.js: every text element alone on a transparent 1080x1350 PNG
+  await pg.addStyleTag({content:'html,body{background:transparent!important}.bg,.sh,.dark,.band,.kc,.hw,.chips,.p,.t,table,.save{visibility:hidden}.on,.on *{visibility:visible!important}'});
+  for(const [n,q] of [['kc','.kc'],['head','.hw'],['chips','.chips'],['note','.p.n'],['table','table'],['save','.save'],['tile','.t']])for(let k=0,c=await pg.$$eval(q,e=>e.length);k<c;k++){
+   await pg.$$eval(q,(e,k)=>{document.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));e[k].classList.add('on')},k);
+   await pg.screenshot({path:path.join(out,`${i+1}_${n}${n=='tile'?k:''}.png`),omitBackground:true});}}}
 await b.close()})();
