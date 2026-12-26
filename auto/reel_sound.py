@@ -1,7 +1,10 @@
 """Sound for a reel, made only with numpy: a soft plucked tune (Mohanam scale), light drum, and kitchen sounds. python3 auto/reel_sound.py DIR out.wav
 DIR/post.json slides may have reel.sound: whistle, sizzle, boil, pour."""
 import json, sys, wave, numpy as np
-d = json.load(open(sys.argv[1] + '/post.json')); S = d['slides']; SR = 44100; R = np.random.default_rng(7)
+import os
+if os.path.exists(sys.argv[1] + '/film.json'): S = [dict(reel=dict(s, cut=1)) for s in json.load(open(sys.argv[1] + '/film.json'))['shots']]  # stop-motion film: shots may also have hits: [[second, chop|whistle|stir|clink]]
+else: S = json.load(open(sys.argv[1] + '/post.json'))['slides']
+SR = 44100; R = np.random.default_rng(7)
 T = sum(s['reel']['sec'] for s in S); N = int(T * SR); out = np.zeros((N, 2))
 def add(x, t, g=1., pan=0.):
     i = int(t * SR); x = x[:max(0, N - i)]
@@ -28,7 +31,7 @@ fade = np.ones(N); m = int(1.6 * SR); fade[-m:] = np.linspace(1, 0, m) ** 1.5; o
 t = 0
 for i, s in enumerate(S):
     r = s['reel']; n = int(r['sec'] * SR); k = r.get('sound', '')
-    if i: w = int(.34 * SR); add(band(R.normal(size=w), 500, 4200) * np.sin(np.linspace(0, np.pi, w)) ** 2, t - .03, .075)
+    if i and not r.get('cut'): w = int(.34 * SR); add(band(R.normal(size=w), 500, 4200) * np.sin(np.linspace(0, np.pi, w)) ** 2, t - .03, .075)
     for q in range(len(s.get('tiles', []))): p = int(.07 * SR); u = np.arange(p) / SR; add(np.sin(2 * np.pi * (520 + 26 * q) * u) * np.exp(-u * 60), t + .36 + .12 * q, .13)
     if k == 'whistle':
         w = int(1.7 * SR); u = np.arange(w) / SR; x = band(R.normal(size=w), 1800, 7500) * .5 + np.sin(2 * np.pi * np.cumsum(1950 + 60 * np.sin(2 * np.pi * 27 * u) + 90 * np.minimum(1, u * 3)) / SR) * .30; add(x * env(w, .18, .5), t + .75, .20)
@@ -36,6 +39,11 @@ for i, s in enumerate(S):
         x = band(R.normal(size=n), *dict(sizzle=(2600, 9500), boil=(180, 900), pour=(700, 3800))[k]); c = np.repeat(R.random(n // 400 + 1) ** (6 if k == 'sizzle' else 2), 400)[:n]; add(x * (.35 + c) * env(n, .25, .35), t, dict(sizzle=.10, boil=.22, pour=.10)[k])
         if k == 'sizzle':
             for _ in range(int(r['sec'] * 9)): p = int(.012 * SR); add(R.normal(size=p) * np.exp(-np.arange(p) / 90), t + .3 + R.random() * (r['sec'] - .6), .10 * R.random(), R.random() - .5)
+    for q, h in r.get('hits', []):
+        if h == 'chop': w = int(.11 * SR); u = np.arange(w) / SR; add(np.sin(2 * np.pi * 330 * u) * np.exp(-u * 70) + band(R.normal(size=w), 800, 4200) * np.exp(-u * 95), t + q, .34)
+        if h == 'clink': w = int(.5 * SR); u = np.arange(w) / SR; add(sum(np.sin(2 * np.pi * f * u) * np.exp(-u * v) for f, v in ((2140, 11), (3390, 15), (5120, 22))), t + q, .045, .2)
+        if h == 'stir': w = int(.32 * SR); add(band(R.normal(size=w), 1100, 5200) * np.sin(np.linspace(0, np.pi, w)) ** 1.5, t + q, .055, -.2)
+        if h == 'whistle': w = int(.52 * SR); u = np.arange(w) / SR; add((band(R.normal(size=w), 1800, 7500) * .5 + np.sin(2 * np.pi * np.cumsum(1950 + 60 * np.sin(2 * np.pi * 27 * u) + 90 * np.minimum(1, u * 6)) / SR) * .3) * env(w, .06, .2), t + q, .19)
     t += r['sec']
 out = np.tanh(out / np.abs(out).max() * 1.15) * .86
 w = wave.open(sys.argv[2], 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((out * 32767).astype('<i2').tobytes()); w.close(); print(round(T, 2), 's, rms', round(float(np.sqrt((out ** 2).mean())), 3))
