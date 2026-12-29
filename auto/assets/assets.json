@@ -654,5 +654,29 @@
  "set_amma_kitchen_cooker": {
   "file": "set/set_amma_kitchen_cooker.jpg",
   "label": "bright morning kitchen, open cooker"
+ },
+ "ing_rava": {
+  "file": "ing/ing_rava.jpg",
+  "label": "rava (semolina), bowl"
+ },
+ "ing_onion_1": {
+  "file": "ing/ing_onion_1.jpg",
+  "label": "one big onion"
+ },
+ "ing_sugar": {
+  "file": "ing/ing_sugar.jpg",
+  "label": "sugar, bowl and spoon"
+ },
+ "ing_lemon": {
+  "file": "ing/ing_lemon.jpg",
+  "label": "lemon, one and a half"
+ },
+ "ing_groundnut_oil": {
+  "file": "ing/ing_groundnut_oil.jpg",
+  "label": "groundnut oil, glass bowl"
+ },
+ "spice_garam_masala": {
+  "file": "spice/spice_garam_masala.jpg",
+  "label": "garam masala powder"
  }
 }
