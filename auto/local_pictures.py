@@ -6,6 +6,14 @@ import gc, json, os, sys, time, torch
 from PIL import Image
 from diffusers import Flux2KleinPipeline
 M = os.environ.get('FLUX', '/opt/flux/m'); torch.set_num_threads(os.cpu_count()); T = torch.bfloat16
+cpu = open('/proc/cpuinfo').read()
+if 'amx_bf16' not in cpu and 'avx512_bf16' not in cpu:  # slower machines: the model stays small in memory (bfloat16), but every layer is calculated in float32, many times faster there
+    torch.nn.Linear.forward = lambda m, x: torch.nn.functional.linear(x.float(), m.weight.float(), None if m.bias is None else m.bias.float()).to(x.dtype)
+    f32 = lambda x: x.float() if x is not None and x.is_floating_point() else x
+    torch.nn.Conv2d._conv_forward = lambda m, x, w, b: torch.nn.functional.conv2d(x.float(), w.float(), f32(b), m.stride, m.padding, m.dilation, m.groups).to(x.dtype)
+    sdpa = torch.nn.functional.scaled_dot_product_attention
+    torch.nn.functional.scaled_dot_product_attention = lambda query, key, value, attn_mask=None, **a: sdpa(query.float(), key.float(), value.float(), attn_mask=f32(attn_mask), **a).to(query.dtype)
+    print('slow machine type: about 3 times longer per picture', flush=True)
 J = [j for j in json.load(open(sys.argv[1])) if not os.path.exists(j['out'])]
 if not J: sys.exit('nothing to do')
 t = time.time(); p = Flux2KleinPipeline.from_pretrained(M, transformer=None, vae=None, torch_dtype=T); E = {}
