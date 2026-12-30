@@ -678,5 +678,17 @@
  "spice_garam_masala": {
   "file": "spice/spice_garam_masala.jpg",
   "label": "garam masala powder"
+ },
+ "ing_green_chillies_3": {
+  "file": "ing/ing_green_chillies_3.jpg",
+  "label": "three whole green chillies"
+ },
+ "set_night_kitchen": {
+  "file": "set/set_night_kitchen.jpg",
+  "label": "night kitchen, lamp, no people"
+ },
+ "set_night_kadai_rava": {
+  "file": "set/set_night_kadai_rava.jpg",
+  "label": "night kitchen, kadai on low flame"
  }
 }
